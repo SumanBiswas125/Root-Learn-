@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<title>Root Learn | Science Mock Test</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+  font-family:Poppins, Arial, sans-serif;
+  background:#e9eef3;
+  margin:0;
+}
+.header{
+  background:linear-gradient(135deg,#003366,#0055aa);
+  color:white;
+  text-align:center;
+  padding:18px;
+}
+.nav{
+  background:white;
+  text-align:center;
+  padding:10px;
+  border-bottom:1px solid #ccc;
+}
+.nav a{
+  text-decoration:none;
+  margin:0 6px;
+  font-weight:600;
+  color:#003366;
+}
+.nav a:hover{color:#d35400}
+
+#timer{
+  text-align:center;
+  font-size:18px;
+  font-weight:bold;
+  margin:15px;
+}
+
+.content{
+  max-width:900px;
+  margin:20px auto;
+  background:white;
+  padding:25px;
+  border-radius:10px;
+  box-shadow:0 4px 15px rgba(0,0,0,.1);
+}
+
+.question{
+  background:#f9fbff;
+  border-left:5px solid #003366;
+  padding:15px;
+  border-radius:8px;
+  margin-bottom:15px;
+}
+.question p{font-weight:600}
+
+.options label{
+  display:block;
+  padding:6px 10px;
+  border-radius:5px;
+  cursor:pointer;
+}
+.options label:hover{background:#eef4ff}
+
+.correct{background:#1dc01d}
+.wrong{background:hsl(0, 95%, 47%)}
+
+button{
+  display:block;
+  margin:25px auto;
+  padding:12px 35px;
+  background:#003366;
+  color:white;
+  border:none;
+  border-radius:6px;
+  font-size:16px;
+  cursor:pointer;
+}
+button:hover{background:#0055aa}
+
+.result{
+  margin-top:20px;
+  padding:15px;
+  font-size:18px;
+  font-weight:bold;
+  border-radius:8px;
+  background:#eef9f0;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+<h2>Science Mock Test</h2>
+<p>Full Marks: 25 | Cut-off: 15.50 | Negative: 3 Wrong = −1</p>
+</div>
+
+<div class="nav">
+<a href="smt1.html">Science Mock 1</a> |
+<a href="smt2.html">Science Mock 2</a> |
+<a href="smt3.html">Science Mock 3</a> |
+<a href="smt4.html">Science Mock 4</a> |
+<a href="smt5.html">Science Mock 5</a>
+</div>
+
+<div id="timer">Time Left: 20:00</div>
+
+<div class="content">
+<form id="testForm">
+
+
+<!-- Q1 -->
+<div class="question">
+<p>1. বংশগতিবিদ্যার 'Operon Model' কে প্রবর্তন করেন?</p>
+<label><input type="radio" name="q1" value="A"> Watson & Crick</label>
+<label><input type="radio" name="q1" value="B"> Jacob & Monod</label>
+<label><input type="radio" name="q1" value="C"> Mendel</label>
+<label><input type="radio" name="q1" value="D"> Morgan</label>
+</div>
+
+<!-- Q2 -->
+<div class="question">
+<p>2. রকেট কোন সংরক্ষণ সূত্রের ওপর ভিত্তি করে মহাকাশে চলে?</p>
+<label><input type="radio" name="q2" value="A"> শক্তির সংরক্ষণ</label>
+<label><input type="radio" name="q2" value="B"> কৌণিক ভরবেগ</label>
+<label><input type="radio" name="q2" value="C"> রৈখিক ভরবেগ</label>
+<label><input type="radio" name="q2" value="D"> ভরের সংরক্ষণ</label>
+</div>
+
+<!-- Q3 -->
+<div class="question">
+<p>3. আধুনিক পর্যায় সারণীর জনক কে?</p>
+<label><input type="radio" name="q3" value="A"> মেন্ডেলিভ</label>
+<label><input type="radio" name="q3" value="B"> মোজলে</label>
+<label><input type="radio" name="q3" value="C"> ডাল্টন</label>
+<label><input type="radio" name="q3" value="D"> বোর</label>
+</div>
+
+<!-- Q4 -->
+<div class="question">
+<p>4. Okazaki fragments জোড়া লাগায় কোন এনজাইম?</p>
+<label><input type="radio" name="q4" value="A"> DNA Polymerase</label>
+<label><input type="radio" name="q4" value="B"> DNA Ligase</label>
+<label><input type="radio" name="q4" value="C"> Helicase</label>
+<label><input type="radio" name="q4" value="D"> Primase</label>
+</div>
+
+<!-- Q5 -->
+<div class="question">
+<p>5. অপটিক্যাল ফাইবার কোন ধর্মের ওপর কাজ করে?</p>
+<label><input type="radio" name="q5" value="A"> প্রতিফলন</label>
+<label><input type="radio" name="q5" value="B"> প্রতিসরণ</label>
+<label><input type="radio" name="q5" value="C"> অভ্যন্তরীণ পূর্ণ প্রতিফলন</label>
+<label><input type="radio" name="q5" value="D"> বিচ্ছুরণ</label>
+</div>
+
+<!-- Q6 -->
+<div class="question">
+<p>6. অ্যাকুয়া রেজিয়া তৈরিতে HCl ও HNO₃ অনুপাত?</p>
+<label><input type="radio" name="q6" value="A"> ১:৩</label>
+<label><input type="radio" name="q6" value="B"> ৩:১</label>
+<label><input type="radio" name="q6" value="C"> ২:১</label>
+<label><input type="radio" name="q6" value="D"> ১:১</label>
+</div>
+
+<!-- Q7 -->
+<div class="question">
+<p>7. মানুষের চোখের কোন অংশে স্পষ্ট প্রতিবিম্ব গঠিত হয়?</p>
+<label><input type="radio" name="q7" value="A"> Blind Spot</label>
+<label><input type="radio" name="q7" value="B"> Fovea Centralis</label>
+<label><input type="radio" name="q7" value="C"> Cornea</label>
+<label><input type="radio" name="q7" value="D"> Iris</label>
+</div>
+
+<!-- Q8 -->
+<div class="question">
+<p>8. ব্যারোমিটারের পাঠ হঠাৎ কমলে কী হয়?</p>
+<label><input type="radio" name="q8" value="A"> পরিষ্কার আকাশ</label>
+<label><input type="radio" name="q8" value="B"> তুষারপাত</label>
+<label><input type="radio" name="q8" value="C"> ঝড়</label>
+<label><input type="radio" name="q8" value="D"> বৃষ্টি</label>
+</div>
+
+<!-- Q9 -->
+<div class="question">
+<p>9. ওজোন স্তরের ক্ষয়ের জন্য দায়ী গ্যাস?</p>
+<label><input type="radio" name="q9" value="A"> CO₂</label>
+<label><input type="radio" name="q9" value="B"> CFC</label>
+<label><input type="radio" name="q9" value="C"> CH₄</label>
+<label><input type="radio" name="q9" value="D"> SO₂</label>
+</div>
+
+<!-- Q10 -->
+<div class="question">
+<p>10. Krebs Cycle কোথায় হয়?</p>
+<label><input type="radio" name="q10" value="A"> সাইটোপ্লাজম</label>
+<label><input type="radio" name="q10" value="B"> মাইটোকন্ড্রিয়া</label>
+<label><input type="radio" name="q10" value="C"> নিউক্লিয়াস</label>
+<label><input type="radio" name="q10" value="D"> রাইবোসোম</label>
+</div>
+
+<!-- Q11 -->
+<div class="question">
+<p>11. শব্দের বেগ সবচেয়ে বেশি হয় কোথায়?</p>
+<label><input type="radio" name="q11" value="A"> বায়ু</label>
+<label><input type="radio" name="q11" value="B"> জল</label>
+<label><input type="radio" name="q11" value="C"> ইস্পাত</label>
+<label><input type="radio" name="q11" value="D"> শূন্যস্থান</label>
+</div>
+
+<!-- Q12 -->
+<div class="question">
+<p>12. কোন অধাতু পিচ্ছিলকারক?</p>
+<label><input type="radio" name="q12" value="A"> ফসফরাস</label>
+<label><input type="radio" name="q12" value="B"> গ্রাফাইট</label>
+<label><input type="radio" name="q12" value="C"> সালফার</label>
+<label><input type="radio" name="q12" value="D"> হীরা</label>
+</div>
+
+<!-- Q13 -->
+<div class="question">
+<p>13. Apical Dominance-এর জন্য দায়ী হরমোন?</p>
+<label><input type="radio" name="q13" value="A"> জিব্বেরেলিন</label>
+<label><input type="radio" name="q13" value="B"> সাইটোকিনিন</label>
+<label><input type="radio" name="q13" value="C"> অক্সিন</label>
+<label><input type="radio" name="q13" value="D"> ইথিলিন</label>
+</div>
+
+<!-- Q14 -->
+<div class="question">
+<p>14. বৃষ্টির ফোঁটা গোলাকার কেন?</p>
+<label><input type="radio" name="q14" value="A"> সান্দ্রতা</label>
+<label><input type="radio" name="q14" value="B"> বায়ুর চাপ</label>
+<label><input type="radio" name="q14" value="C"> পৃষ্ঠটান</label>
+<label><input type="radio" name="q14" value="D"> মাধ্যাকর্ষণ</label>
+</div>
+
+<!-- Q15 -->
+<div class="question">
+<p>15. LPG-এর প্রধান উপাদান?</p>
+<label><input type="radio" name="q15" value="A"> মিথেন ও ইথেন</label>
+<label><input type="radio" name="q15" value="B"> প্রোপেন ও বিউটেন</label>
+<label><input type="radio" name="q15" value="C"> হাইড্রোজেন</label>
+<label><input type="radio" name="q15" value="D"> হিলিয়াম</label>
+</div>
+
+<!-- Q16 -->
+<div class="question">
+<p>16. Pernicious Anemia কোন ভিটামিনের অভাবে?</p>
+<label><input type="radio" name="q16" value="A"> Vit B1</label>
+<label><input type="radio" name="q16" value="B"> Vit B6</label>
+<label><input type="radio" name="q16" value="C"> Vit B12</label>
+<label><input type="radio" name="q16" value="D"> Vit B2</label>
+</div>
+
+<!-- Q17 -->
+<div class="question">
+<p>17. পেন্ডুলাম ঘড়ি চাঁদে নিলে দোলনকাল?</p>
+<label><input type="radio" name="q17" value="A"> বাড়বে</label>
+<label><input type="radio" name="q17" value="B"> কমবে</label>
+<label><input type="radio" name="q17" value="C"> একই থাকবে</label>
+<label><input type="radio" name="q17" value="D"> শূন্য হবে</label>
+</div>
+
+<!-- Q18 -->
+<div class="question">
+<p>18. Saponification-এর উপজাত কী?</p>
+<label><input type="radio" name="q18" value="A"> ইথানল</label>
+<label><input type="radio" name="q18" value="B"> গ্লিসারল</label>
+<label><input type="radio" name="q18" value="C"> মিথানল</label>
+<label><input type="radio" name="q18" value="D"> ফর্মিক অ্যাসিড</label>
+</div>
+
+<!-- Q19 -->
+<div class="question">
+<p>19. Master of Master Gland কোনটি?</p>
+<label><input type="radio" name="q19" value="A"> পিটুইটারি</label>
+<label><input type="radio" name="q19" value="B"> থাইরয়েড</label>
+<label><input type="radio" name="q19" value="C"> হাইপোথ্যালামাস</label>
+<label><input type="radio" name="q19" value="D"> অ্যাড্রিনাল</label>
+</div>
+
+<!-- Q20 -->
+<div class="question">
+<p>20. হীরা উজ্জ্বল দেখায় কেন?</p>
+<label><input type="radio" name="q20" value="A"> উচ্চ প্রতিসরাঙ্ক ও TIR</label>
+<label><input type="radio" name="q20" value="B"> বিচ্ছুরণ</label>
+<label><input type="radio" name="q20" value="C"> প্রতিফলন</label>
+<label><input type="radio" name="q20" value="D"> মেরুকরণ</label>
+</div>
+
+<!-- Q21 -->
+<div class="question">
+<p>21. কাঁচ আসলে কী?</p>
+<label><input type="radio" name="q21" value="A"> স্ফটিকাকার কঠিন</label>
+<label><input type="radio" name="q21" value="B"> অতিশীতল তরল</label>
+<label><input type="radio" name="q21" value="C"> পলিমার</label>
+<label><input type="radio" name="q21" value="D"> কোনোটিই নয়</label>
+</div>
+
+<!-- Q22 -->
+<div class="question">
+<p>22. কোন দশায় ক্রোমোজোম স্পষ্ট দেখা যায়?</p>
+<label><input type="radio" name="q22" value="A"> প্রফেজ</label>
+<label><input type="radio" name="q22" value="B"> মেটাফেজ</label>
+<label><input type="radio" name="q22" value="C"> অ্যানাফেজ</label>
+<label><input type="radio" name="q22" value="D"> টেলোফেজ</label>
+</div>
+
+<!-- Q23 -->
+<div class="question">
+<p>23. মহাকর্ষীয় ধ্রুবক G-এর একক?</p>
+<label><input type="radio" name="q23" value="A"> Nm/kg</label>
+<label><input type="radio" name="q23" value="B"> Nm²/kg²</label>
+<label><input type="radio" name="q23" value="C"> m/s²</label>
+<label><input type="radio" name="q23" value="D"> J/kg</label>
+</div>
+
+<!-- Q24 -->
+<div class="question">
+<p>24. নন-স্টিক কোটিং কী দিয়ে?</p>
+<label><input type="radio" name="q24" value="A"> PVC</label>
+<label><input type="radio" name="q24" value="B"> টেফলন</label>
+<label><input type="radio" name="q24" value="C"> রবার</label>
+<label><input type="radio" name="q24" value="D"> নাইলন</label>
+</div>
+
+<!-- Q25 -->
+<div class="question">
+<p>25. রক্ততঞ্চনে সাহায্যকারী খনিজ?</p>
+<label><input type="radio" name="q25" value="A"> Fe</label>
+<label><input type="radio" name="q25" value="B"> Mg</label>
+<label><input type="radio" name="q25" value="C"> Ca</label>
+<label><input type="radio" name="q25" value="D"> Na</label>
+</div>
+
+
+
+<button type="button" onclick="submitTest()">Submit Test</button>
+</form>
+
+<div id="result" class="result"></div>
+</div>
+
+<script>
+/* TIMER */
+let time=20*60;
+let timer=setInterval(()=>{
+ let m=Math.floor(time/60);
+ let s=time%60; s=s<10?"0"+s:s;
+ document.getElementById("timer").innerHTML="Time Left: "+m+":"+s;
+ time--;
+ if(time<0){clearInterval(timer);submitTest();}
+},1000);
+
+/* ANSWERS */
+const answers={
+ q1:"B",
+ q2:"C",
+ q3:"B",
+ q4:"B",
+ q5:"C",
+ q6:"B",
+ q7:"B",
+ q8:"C",
+ q9:"B",
+ q10:"B",
+ q11:"C",
+ q12:"B",
+ q13:"C",
+ q14:"C",
+ q15:"B",
+ q16:"C",
+ q17:"A",
+ q18:"B",
+ q19:"C",
+ q20:"A",
+ q21:"B",
+ q22:"B",
+ q23:"B",
+ q24:"B",
+ q25:"C"
+};
+
+function submitTest(){
+ clearInterval(timer);
+ let correct=0, wrong=0;
+
+ for(let q in answers){
+  let right=answers[q];
+  let opts=document.querySelectorAll(`input[name="${q}"]`);
+  opts.forEach(o=>{
+    let label=o.parentElement;
+    if(o.value===right) label.classList.add("correct");
+    if(o.checked && o.value!==right){
+      label.classList.add("wrong"); wrong++;
+    }
+    if(o.checked && o.value===right) correct++;
+    o.disabled=true;
+  });
+ }
+
+ let negative=Math.floor(wrong/3);
+ let score=correct-negative;
+ let status=score>=15.5
+ ? "<span style='color:green'>PASS</span>"
+ : "<span style='color:red'>FAIL</span>";
+
+ document.getElementById("result").innerHTML=
+ `Correct: ${correct} | Wrong: ${wrong}<br>
+  Final Score: ${score}<br>Status: ${status}`;
+}
+</script>
+</body>
+</html>

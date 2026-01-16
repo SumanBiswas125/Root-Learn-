@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<title>Root Learn | History Mock Test</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+  font-family:Poppins, Arial, sans-serif;
+  background:#e9eef3;
+  margin:0;
+}
+.header{
+  background:linear-gradient(135deg,#003366,#0055aa);
+  color:white;
+  text-align:center;
+  padding:18px;
+}
+.nav{
+  background:white;
+  text-align:center;
+  padding:10px;
+  border-bottom:1px solid #ccc;
+}
+.nav a{
+  text-decoration:none;
+  margin:0 6px;
+  font-weight:600;
+  color:#003366;
+}
+.nav a:hover{color:#d35400}
+
+#timer{
+  text-align:center;
+  font-size:18px;
+  font-weight:bold;
+  margin:15px;
+}
+
+.content{
+  max-width:900px;
+  margin:20px auto;
+  background:white;
+  padding:25px;
+  border-radius:10px;
+  box-shadow:0 4px 15px rgba(0,0,0,.1);
+}
+
+.question{
+  background:#f9fbff;
+  border-left:5px solid #003366;
+  padding:15px;
+  border-radius:8px;
+  margin-bottom:15px;
+}
+.question p{font-weight:600}
+
+.options label{
+  display:block;
+  padding:6px 10px;
+  border-radius:5px;
+  cursor:pointer;
+}
+.options label:hover{background:#eef4ff}
+
+.correct{background:#d4f7d4}
+.wrong{background:#f9d6d6}
+
+button{
+  display:block;
+  margin:25px auto;
+  padding:12px 35px;
+  background:#003366;
+  color:white;
+  border:none;
+  border-radius:6px;
+  font-size:16px;
+  cursor:pointer;
+}
+button:hover{background:#0055aa}
+
+.result{
+  margin-top:20px;
+  padding:15px;
+  font-size:18px;
+  font-weight:bold;
+  border-radius:8px;
+  background:#eef9f0;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+<h2>History Mock Test</h2>
+<p>Full Marks: 25 | Cut-off: 15.50 | Negative: 3 Wrong = −1</p>
+</div>
+
+<div class="nav">
+<a href="history mock test 1.html">History Mock 1</a> |
+<a href="history mock test 2.html">History Mock 2</a> |
+<a href="history mock test 3.html">History Mock 3</a> |
+<a href="history mock test 4.html">History Mock 4</a> |
+<a href="history mock test 5.html">History Mock 5</a>
+</div>
+
+<div id="timer">Time Left: 20:00</div>
+
+<div class="content">
+<form id="testForm">
+
+<!-- Q1 -->
+<div class="question">
+<p>1. ‘সাকুদিত্য’ নামে পরিচিত কে?</p>
+<div class="options">
+<label><input type="radio" name="q1" value="A"> বৃৎগুপ্ত</label>
+<label><input type="radio" name="q1" value="B"> চন্দ্রগুপ্ত</label>
+<label><input type="radio" name="q1" value="C"> কুমারগুপ্ত</label>
+<label><input type="radio" name="q1" value="D"> সমুদ্রগুপ্ত</label>
+</div>
+</div>
+
+<!-- Q2 -->
+<div class="question">
+<p>2. কম্ব সাহিত্যের ‘ত্রিরত্ন’-এর অন্তর্ভুক্ত নন?</p>
+<div class="options">
+<label><input type="radio" name="q2" value="A"> পম্পা</label>
+<label><input type="radio" name="q2" value="B"> অমোঘবর্ষ</label>
+<label><input type="radio" name="q2" value="C"> রন্না</label>
+<label><input type="radio" name="q2" value="D"> অপস্তম্ব</label>
+</div>
+</div>
+
+<!-- Q3 -->
+<div class="question">
+<p>3. কোন রাজ্য যুদ্ধে প্রথম হাতিয়ার ব্যবহার করে?</p>
+<div class="options">
+<label><input type="radio" name="q3" value="A"> কোশল</label>
+<label><input type="radio" name="q3" value="B"> মগধ</label>
+<label><input type="radio" name="q3" value="C"> চম্পা</label>
+<label><input type="radio" name="q3" value="D"> অবন্তী</label>
+</div>
+</div>
+
+<!-- Q4 -->
+<div class="question">
+<p>4. “রেলপথের কোনো উপযোগিতা নেই”— কে বলেছিলেন?</p>
+<div class="options">
+<label><input type="radio" name="q4" value="A"> দাদাভাই নৌরজি</label>
+<label><input type="radio" name="q4" value="B"> দিনশা ওয়াচা</label>
+<label><input type="radio" name="q4" value="C"> জি বি যোশি</label>
+<label><input type="radio" name="q4" value="D"> বাল গঙ্গাধর তিলক</label>
+</div>
+</div>
+
+<!-- Q5 -->
+<div class="question">
+<p>5. খুদি মোল্লা ও শুস্ত পাল যুক্ত ছিলেন কোন বিদ্রোহে?</p>
+<div class="options">
+<label><input type="radio" name="q5" value="A"> কোল</label>
+<label><input type="radio" name="q5" value="B"> নীল</label>
+<label><input type="radio" name="q5" value="C"> সাঁওতাল</label>
+<label><input type="radio" name="q5" value="D"> পাবনা</label>
+</div>
+</div>
+
+<!-- Q6 -->
+<div class="question">
+<p>6. কার কাছ থেকে মালিক কাফুর কোহিনূর হিরে লাভ করেন?</p>
+<div class="options">
+<label><input type="radio" name="q6" value="A"> রামরাজ</label>
+<label><input type="radio" name="q6" value="B"> প্রতাপরুদ্র দেব</label>
+<label><input type="radio" name="q6" value="C"> কর্ণদেব</label>
+<label><input type="radio" name="q6" value="D"> ভীমদেব</label>
+</div>
+</div>
+
+<!-- Q7 -->
+<div class="question">
+<p>7. সুলতানি যুগে দান করা জমির থেকে কোনো কর আদায় করা হত না। নিম্নলিখিত কোনটি/কোনগুলি দান করা জমি ছিল?</p>
+<p>(i) মিলক, (ii) ইক্তা, (iii) ওয়াকফ, (iv) ইনাম</p>
+<div class="options">
+<label><input type="radio" name="q7" value="A"> (i), (ii)</label>
+<label><input type="radio" name="q7" value="B"> (ii), (iii)</label>
+<label><input type="radio" name="q7" value="C"> (iii), (iv)</label>
+<label><input type="radio" name="q7" value="D"> (i), (iii), (iv)</label>
+</div>
+</div>
+
+<!-- Q8 -->
+<div class="question">
+<p>8. কাকে 'দক্ষিণ ভারতের মনু' বলা হয়?</p>
+<div class="options">
+<label><input type="radio" name="q8" value="A"> বাকপতি</label>
+<label><input type="radio" name="q8" value="B"> সন্ধাকর নন্দী</label>
+<label><input type="radio" name="q8" value="C"> অপস্তম্ব</label>
+<label><input type="radio" name="q8" value="D"> তিরুণ বক্কারাসু</label>
+</div>
+</div>
+
+<!-- Q9 -->
+<div class="question">
+<p>9. গান্ধার শিল্পের অন্যতম বৈশিষ্ট্য ছিল-</p>
+<div class="options">
+<label><input type="radio" name="q9" value="A"> কালো পাথরের খোদাই করা মূর্তি</label>
+<label><input type="radio" name="q9" value="B"> প্লাস্টার অব প্যারিসের ব্যবহার</label>
+<label><input type="radio" name="q9" value="C"> মহাযান বৌদ্ধ ধর্মের সাথে ঘনিষ্ঠ সম্পর্ক</label>
+<label><input type="radio" name="q9" value="D"> সবগুলিই</label>
+</div>
+</div>
+
+
+<!-- Q10 -->
+<div class="question">
+<p>10. ভারতের প্রথম নির্বাক চলচ্চিত্র হল-</p>
+<div class="options">
+<label><input type="radio" name="q10" value="A"> রাজা হরিশচন্দ্র</label>
+<label><input type="radio" name="q10" value="B"> আলম আরা</label>
+<label><input type="radio" name="q10" value="C"> জামাইষষ্ঠী</label>
+<label><input type="radio" name="q10" value="D"> পুণ্ডলিক</label>
+</div>
+</div>
+
+<!-- Q11 -->
+<div class="question">
+<p>11. গলাবাঈ অপর কী নামে প্রসিদ্ধ?</p>
+<div class="options">
+<label><input type="radio" name="q11" value="A"> পণ্ডিত রমাবাঈ</label>
+<label><input type="radio" name="q11" value="B"> মাতাজি মহারানি অপস্বিনী</label>
+<label><input type="radio" name="q11" value="C"> মুথুলক্ষ্মী রেড্ডি</label>
+<label><input type="radio" name="q11" value="D"> কোনোটিই নয়</label>
+</div>
+</div>
+
+<!-- Q12 -->
+<div class="question">
+<p>12. প্রথম মহিলা হিসেবে মাদ্রাজ লেজিসলেটিভ কাউন্সিলে মুথুলক্ষ্মী রেড্ডি সদস্য হন কত সালে?</p>
+<div class="options">
+<label><input type="radio" name="q12" value="A"> 1923</label>
+<label><input type="radio" name="q12" value="B"> 1925</label>
+<label><input type="radio" name="q12" value="C"> 1926</label>
+<label><input type="radio" name="q12" value="D"> 1927</label>
+</div>
+</div>
+
+<!-- Q13 -->
+<div class="question">
+<p>13. কাকে 'মহারাষ্ট্রের সক্রেটিস' বলা হয়?</p>
+<div class="options">
+<label><input type="radio" name="q13" value="A"> জ্যোতিবা ফুলে</label>
+<label><input type="radio" name="q13" value="B"> বাল গঙ্গাধর তিলক</label>
+<label><input type="radio" name="q13" value="C"> এম. জি. রানাডে</label>
+<label><input type="radio" name="q13" value="D"> আত্মারাম পাণ্ডুরঙ্গ</label>
+</div>
+</div>
+
+<!-- Q14 -->
+<div class="question">
+<p>14. নিম্নলিখিত কোন্ জোড়টি সঠিক?</p>
+<p>(i) রাধাকান্ত দেব – ব্রিটিশ ইন্ডিয়ান অ্যাসোসিয়েশনের প্রথম সভাপতি<br>
+(ii) গাজালু লক্ষ্মীনারাসু চেট্টি – মাদ্রাজ মহাজন সভার প্রতিষ্ঠাতা<br>
+(iii) সুরেন্দ্রনাথ ব্যানার্জি – ভারত সভার প্রতিষ্ঠাতা</p>
+<div class="options">
+<label><input type="radio" name="q14" value="A"> (i)</label>
+<label><input type="radio" name="q14" value="B"> (ii)</label>
+<label><input type="radio" name="q14" value="C"> (iii)</label>
+<label><input type="radio" name="q14" value="D"> (i), (ii), (iii)</label>
+</div>
+</div>
+
+<!-- Q15 -->
+<div class="question">
+<p>15. নিম্নলিখিত কোন চোল শাসক সিংহল জয় করেছিলেন?</p>
+<div class="options">
+<label><input type="radio" name="q15" value="A"> প্রথম আদিত্য</label>
+<label><input type="radio" name="q15" value="B"> প্রথম রাজেন্দ্র</label>
+<label><input type="radio" name="q15" value="C"> প্রথম রাজরাজ</label>
+<label><input type="radio" name="q15" value="D"> বিজয়ালয়</label>
+</div>
+</div>
+
+<!-- Q16 -->
+<div class="question">
+<p>16. বিবৃতি (A): হর্ষবর্ধন প্রয়াগে সম্মেলনের আয়োজন করেন।<br>
+ব্যাখ্যা (R): তিনি শুধুমাত্র মহাযান বৌদ্ধ ধর্মকে জনপ্রিয় করতে চেয়েছিলেন।</p>
+<div class="options">
+<label><input type="radio" name="q16" value="A"> A ও R উভয়ই সঠিক এবং A-এর সঠিক ব্যাখ্যা R</label>
+<label><input type="radio" name="q16" value="B"> A ও R উভয়ই সঠিক, কিন্তু A-এর সঠিক ব্যাখ্যা R নয়</label>
+<label><input type="radio" name="q16" value="C"> শুধুমাত্র A সঠিক</label>
+<label><input type="radio" name="q16" value="D"> শুধুমাত্র R সঠিক</label>
+</div>
+</div>
+
+<!-- Q17 -->
+<div class="question">
+<p>17. খ্রিস্টীয় তৃতীয় শতকে রুম আক্রমণের ফলে ভারতীয় বাণিজ্য কোন অঞ্চলের ওপর নির্ভরশীল হয়ে পড়ে?</p>
+<div class="options">
+<label><input type="radio" name="q17" value="A"> উত্তর-পশ্চিম ভারত</label>
+<label><input type="radio" name="q17" value="B"> মধ্য ও দক্ষিণ ভারত</label>
+<label><input type="radio" name="q17" value="C"> উত্তর ও দক্ষিণ ভারত</label>
+<label><input type="radio" name="q17" value="D"> দক্ষিণ-পূর্ব ভারত, মধ্য ভারত ও দক্ষিণ ভারত</label>
+</div>
+</div>
+
+<!-- Q18 -->
+<div class="question">
+<p>18. দ্রাবিড়ের নিম্নলিখিত কোন্ মুখ্য প্রকার দেব সম্পদ তামিলনাড়ুর সঙ্গম সাহিত্যে আছে?</p>
+<p>(i) মায়ো (ii) তিরুমল (iii) স্কন্দ (iv) বরুণম</p>
+<div class="options">
+<label><input type="radio" name="q18" value="A"> (i)</label>
+<label><input type="radio" name="q18" value="B"> (ii)</label>
+<label><input type="radio" name="q18" value="C"> (iii)</label>
+<label><input type="radio" name="q18" value="D"> (iv)</label>
+</div>
+</div>
+
+<!-- Q19 -->
+<div class="question">
+<p>19. নিম্নলিখিত দ্রাবিড় ভাষার কোনটি দ্রাবিড় ভাষা থেকে তার নিজস্ব লেখা হত?</p>
+<div class="options">
+<label><input type="radio" name="q19" value="A"> তামিল</label>
+<label><input type="radio" name="q19" value="B"> তেলুগু</label>
+<label><input type="radio" name="q19" value="C"> কান্নাড়া</label>
+<label><input type="radio" name="q19" value="D"> কোনোটিই নয়</label>
+</div>
+</div>
+
+<!-- Q20 -->
+<div class="question">
+<p>20. নটীকোলের ওপরের সংখ্যা বিধায় কোন উপনিষদের উল্লেখ রয়েছে?</p>
+<div class="options">
+<label><input type="radio" name="q20" value="A"> বৃহদারণ্যক উপনিষদে</label>
+<label><input type="radio" name="q20" value="B"> ছান্দোগ্য উপনিষদে</label>
+<label><input type="radio" name="q20" value="C"> মুণ্ডক উপনিষদে</label>
+<label><input type="radio" name="q20" value="D"> কেন উপনিষদে</label>
+</div>
+</div>
+
+<!-- Q21 -->
+<div class="question">
+<p>21. আহর সংস্কৃতির অপর নাম কী?</p>
+<div class="options">
+<label><input type="radio" name="q21" value="A"> মালওয়া সংস্কৃতি</label>
+<label><input type="radio" name="q21" value="B"> বানাস সংস্কৃতি</label>
+<label><input type="radio" name="q21" value="C"> হড়প্পা সংস্কৃতি</label>
+<label><input type="radio" name="q21" value="D"> ঝুকর সংস্কৃতি</label>
+</div>
+</div>
+
+<!-- Q22 -->
+<div class="question">
+<p>22. নিম্নলিখিত কে উল্লেখ করেছিলেন, সমস্ত কিছু যা পৃথিবীতে অভিকর্ষিত হয়, যা পরবর্তীকালে নিউটন প্রমাণ করেন?</p>
+<div class="options">
+<label><input type="radio" name="q22" value="A"> আর্যভট্ট</label>
+<label><input type="radio" name="q22" value="B"> ভাস্করাচার্য</label>
+<label><input type="radio" name="q22" value="C"> ব্রহ্মগুপ্ত</label>
+<label><input type="radio" name="q22" value="D"> বরাহমিহির</label>
+</div>
+</div>
+
+<!-- Q23 -->
+<div class="question">
+<p>23. নিম্নলিখিত কোন্টি সঠিক নয়?</p>
+<div class="options">
+<label><input type="radio" name="q23" value="A"> আহর সংস্কৃতি তাম্রপ্রস্তর যুগের</label>
+<label><input type="radio" name="q23" value="B"> আহর সংস্কৃতির অপর নাম বানাস সংস্কৃতি</label>
+<label><input type="radio" name="q23" value="C"> আহর সংস্কৃতির উদ্ভব গুজরাটে</label>
+<label><input type="radio" name="q23" value="D"> আহর সংস্কৃতি রাজস্থানে বিস্তৃত</label>
+</div>
+</div>
+
+<!-- Q24 -->
+<div class="question">
+<p>24. সঠিক ক্রম কোন্টি?</p>
+<p>(i) আগস্ট অফার<br>
+(iii) ভারত ছাড়ো আন্দোলন<br>
+(ii) আই এন এ-র বিচার<br>
+(iv) নৌবিদ্রোহ</p>
+<div class="options">
+<label><input type="radio" name="q24" value="A"> (ii), (i), (iii), (iv)</label>
+<label><input type="radio" name="q24" value="B"> (i), (iii), (ii), (iv)</label>
+<label><input type="radio" name="q24" value="C"> (iii), (i), (iv), (ii)</label>
+<label><input type="radio" name="q24" value="D"> (iv), (iii), (ii), (i)</label>
+</div>
+</div>
+
+<!-- Q25 -->
+<div class="question">
+<p>25. কোন্ ঘটনাকে ভারত সচিব মন্টেগু ‘Preventive Murder’ বলে সমালোচনা করেন?</p>
+<div class="options">
+<label><input type="radio" name="q25" value="A"> চৌরিচৌরা ঘটনা</label>
+<label><input type="radio" name="q25" value="B"> কাকোরি ষড়যন্ত্র</label>
+<label><input type="radio" name="q25" value="C"> জালিয়ানওয়ালাবাগ হত্যাকাণ্ড</label>
+<label><input type="radio" name="q25" value="D"> বঙ্গভঙ্গ</label>
+</div>
+</div>
+
+
+
+<button type="button" onclick="submitTest()">Submit Test</button>
+</form>
+
+<div id="result" class="result"></div>
+</div>
+
+<script>
+/* TIMER */
+let time=20*60;
+let timer=setInterval(()=>{
+ let m=Math.floor(time/60);
+ let s=time%60; s=s<10?"0"+s:s;
+ document.getElementById("timer").innerHTML="Time Left: "+m+":"+s;
+ time--;
+ if(time<0){clearInterval(timer);submitTest();}
+},1000);
+
+/* ANSWERS */
+const answers={
+ q1:"D",q2:"D",q3:"B",q4:"A",q5:"B",
+q6:"B",q7:"C",q8:"C",q9:"D",q10:"A",
+q11:"B",q12:"A",q13:"C",q14:"D",q15:"B",
+q16:"B",q17:"D",q18:"A",q19:"A",q20:"A",
+q21:"B",q22:"C",q23:"C",q24:"B",q25:"C"
+};
+
+function submitTest(){
+ clearInterval(timer);
+ let correct=0, wrong=0;
+
+ for(let q in answers){
+  let right=answers[q];
+  let opts=document.querySelectorAll(`input[name="${q}"]`);
+  opts.forEach(o=>{
+    let label=o.parentElement;
+    if(o.value===right) label.classList.add("correct");
+    if(o.checked && o.value!==right){
+      label.classList.add("wrong"); wrong++;
+    }
+    if(o.checked && o.value===right) correct++;
+    o.disabled=true;
+  });
+ }
+
+ let negative=Math.floor(wrong/3);
+ let score=correct-negative;
+ let status=score>=15.5
+ ? "<span style='color:green'>PASS</span>"
+ : "<span style='color:red'>FAIL</span>";
+
+ document.getElementById("result").innerHTML=
+ `Correct: ${correct} | Wrong: ${wrong}<br>
+  Final Score: ${score}<br>Status: ${status}`;
+}
+</script>
+</body>
+</html>

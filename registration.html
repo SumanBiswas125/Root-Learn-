@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Root Learn | Registration</title>
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      background: #f0f4f8;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: #2e7d32;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 28px;
+    }
+    nav {
+      text-align: center;
+      background: #ffffff;
+      padding: 10px 0;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    nav a {
+      margin: 0 10px;
+      text-decoration: none;
+      color: #2e7d32;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #145a32;
+    }
+    form {
+      max-width: 700px;
+      margin: 30px auto;
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+    h2, h3 {
+      color: #2e7d32;
+    }
+    input[type="text"], input[type="email"], input[type="date"], select, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      box-sizing: border-box;
+      font-size: 16px;
+      transition: border-color 0.3s;
+    }
+    input:focus, select:focus, textarea:focus {
+      border-color: #2e7d32;
+      outline: none;
+    }
+    textarea {
+      resize: vertical;
+      min-height: 80px;
+    }
+    button {
+      width: 100%;
+      padding: 15px;
+      background: #2e7d32;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 18px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    button:hover {
+      background: #145a32;
+    }
+    footer {
+      text-align: center;
+      padding: 15px 0;
+      background: #e0e0e0;
+      margin-top: 20px;
+      font-size: 14px;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Student Registration Form</h1>
+</header>
+
+<nav>
+  <a href="index.html">Home</a> |
+  <a href="about.html">About</a> |
+  <a href="courses.html">Courses</a> |
+  <a href="free.html">Free Courses</a> |
+  <a href="registration.html">Registration</a> |
+  <a href="mock test.html">Free Mock Test</a>
+</nav>
+
+<form id="registrationForm">
+  <h2>Personal Information</h2>
+  <input type="text" name="fullname" placeholder="Full Name" required>
+  <input type="text" name="fathername" placeholder="Father's Name" required>
+  <input type="text" name="mothername" placeholder="Mother's Name" required>
+  <label>Date of Birth:</label>
+  <input type="date" name="dob" required>
+  <label>Gender:</label>
+  <select name="gender" required>
+    <option value="">Select Gender</option>
+    <option>Male</option>
+    <option>Female</option>
+    <option>Other</option>
+  </select>
+  <label>Blood Group:</label>
+  <select name="blood" required>
+    <option value="">Select Blood Group</option>
+    <option>A+</option><option>A-</option>
+    <option>B+</option><option>B-</option>
+    <option>O+</option><option>O-</option>
+    <option>AB+</option><option>AB-</option>
+  </select>
+  <label>Marital Status:</label>
+  <select name="marital" required>
+    <option value="">Select Status</option>
+    <option>Single</option>
+    <option>Married</option>
+  </select>
+  <label>Religion:</label>
+  <select name="religion" required>
+    <option value="">Select Religion</option>
+    <option>Hindu</option>
+    <option>Muslim</option>
+    <option>Christian</option>
+    <option>Buddhist</option>
+    <option>Sikh</option>
+    <option>Jain</option>
+    <option>Other</option>
+  </select>
+
+  <h2>Contact Information</h2>
+  <input type="text" name="phone" placeholder="Mobile Number" required>
+  <input type="email" name="email" placeholder="Email Address" required>
+  <textarea name="address" placeholder="Full Address" required></textarea>
+
+  <h2>Academic Information</h2>
+  <label>Select Class:</label>
+  <select name="class" required>
+    <option value="">Select Class</option>
+    <option>Class 5</option>
+    <option>Class 6</option>
+    <option>Class 7</option>
+    <option>Class 8</option>
+    <option>Class 9</option>
+    <option>Class 10</option>
+    <option>Class 11</option>
+    <option>Class 12</option>
+    <option>Competitive Exam</option>
+  </select>
+  <input type="text" name="school" placeholder="Previous School / College" required>
+  <label>Medium:</label>
+  <select name="medium" required>
+    <option value="">Select Medium</option>
+    <option>Bengali</option>
+    <option>English</option>
+  </select>
+
+  <button type="submit">Submit Registration</button>
+</form>
+
+<footer>
+  © 2025 Root Learn — All Rights Reserved
+</footer>
+
+<script>
+document.getElementById('registrationForm').addEventListener('submit', function(e){
+  e.preventDefault();
+
+  let name = this.fullname.value;
+  let father = this.fathername.value;
+  let mother = this.mothername.value;
+  let dob = this.dob.value;
+  let gender = this.gender.value;
+  let blood = this.blood.value;
+  let marital = this.marital.value;
+  let religion = this.religion.value;
+  let phone = this.phone.value;
+  let email = this.email.value;
+  let address = this.address.value;
+  let studentClass = this.class.value;
+  let school = this.school.value;
+  let medium = this.medium.value;
+
+  let message = `     নতুন রেজিস্ট্রেশন\n\nনাম: ${name}\nপিতার নাম: ${father}\nমাতার নাম: ${mother}\nজন্ম তারিখ: ${dob}\nলিঙ্গ: ${gender}\nরক্তের গ্রুপ: ${blood}\nবৈবাহিক অবস্থা: ${marital}\nধর্ম: ${religion}\nফোন: ${phone}\nইমেইল: ${email}\nঠিকানা: ${address}\nক্লাস: ${studentClass}\nপূর্ববর্তী স্কুল/কলেজ: ${school}\nমাধ্যম: ${medium}`;
+
+  // মালিকের WhatsApp নম্বর (country code সহ)
+  let whatsappNumber = "918250462798"; // এখানে মালিকের নম্বর বসাও
+  let url = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
+  window.open(url, '_blank');
+});
+</script>
+
+</body>
+</html>

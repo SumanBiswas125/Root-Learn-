@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<title>Root Learn | History Mock Test</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+  font-family:Poppins, Arial, sans-serif;
+  background:#e9eef3;
+  margin:0;
+}
+.header{
+  background:linear-gradient(135deg,#003366,#0055aa);
+  color:white;
+  text-align:center;
+  padding:18px;
+}
+.nav{
+  background:white;
+  text-align:center;
+  padding:10px;
+  border-bottom:1px solid #ccc;
+}
+.nav a{
+  text-decoration:none;
+  margin:0 6px;
+  font-weight:600;
+  color:#003366;
+}
+.nav a:hover{color:#d35400}
+
+#timer{
+  text-align:center;
+  font-size:18px;
+  font-weight:bold;
+  margin:15px;
+}
+
+.content{
+  max-width:900px;
+  margin:20px auto;
+  background:white;
+  padding:25px;
+  border-radius:10px;
+  box-shadow:0 4px 15px rgba(0,0,0,.1);
+}
+
+.question{
+  background:#f9fbff;
+  border-left:5px solid #003366;
+  padding:15px;
+  border-radius:8px;
+  margin-bottom:15px;
+}
+.question p{font-weight:600}
+
+.options label{
+  display:block;
+  padding:6px 10px;
+  border-radius:5px;
+  cursor:pointer;
+}
+.options label:hover{background:#eef4ff}
+
+.correct{background:#d4f7d4}
+.wrong{background:#f9d6d6}
+
+button{
+  display:block;
+  margin:25px auto;
+  padding:12px 35px;
+  background:#003366;
+  color:white;
+  border:none;
+  border-radius:6px;
+  font-size:16px;
+  cursor:pointer;
+}
+button:hover{background:#0055aa}
+
+.result{
+  margin-top:20px;
+  padding:15px;
+  font-size:18px;
+  font-weight:bold;
+  border-radius:8px;
+  background:#eef9f0;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+<h2>History Mock Test</h2>
+<p>Full Marks: 25 | Cut-off: 15.50 | Negative: 3 Wrong = −1</p>
+</div>
+
+<div class="nav">
+  <a href="Gk.html">GK mock test 1</a> |
+  <a href="Gk2.html">GK mock test 2</a> |
+  <a href="GK3.html">GK mock test 3</a> |
+  <a href="GK4.html">GK mock test 4</a> |
+  <a href="Gk5.html">Gk mock test 5</a> |
+</div>
+
+<div id="timer">Time Left: 20:00</div>
+
+<div class="content">
+<form id="testForm">
+
+<!-- Q1 -->
+<div class="question">
+<p>1. কানাডার রাজধানী হল-</p>
+<label><input type="radio" name="q1" value="A"> টরন্টো</label>
+<label><input type="radio" name="q1" value="B"> মনট্রিয়ল</label>
+<label><input type="radio" name="q1" value="C"> ভ্যানকুভার</label>
+<label><input type="radio" name="q1" value="D"> ওটাওয়া</label>
+</div>
+
+<!-- Q2 -->
+<div class="question">
+<p>2. নিম্নলিখিতের মধ্যে কাকে ‘এশিয়ার আলো’ বলা হয়?</p>
+<label><input type="radio" name="q2" value="A"> মহাবীর</label>
+<label><input type="radio" name="q2" value="B"> বুদ্ধ</label>
+<label><input type="radio" name="q2" value="C"> আকবর</label>
+<label><input type="radio" name="q2" value="D"> অশোক</label>
+</div>
+
+<!-- Q3 -->
+<div class="question">
+<p>3. অশ্রুর দ্বার (Gate of Tears) হল-</p>
+<label><input type="radio" name="q3" value="A"> এবারদিন (স্কটল্যান্ড)</label>
+<label><input type="radio" name="q3" value="B"> বাক-এল-মান্দেব</label>
+<label><input type="radio" name="q3" value="C"> প্রেইরি (অস্ট্রেলিয়া)</label>
+<label><input type="radio" name="q3" value="D"> পামির (মধ্য এশিয়া)</label>
+</div>
+
+<!-- Q4 -->
+<div class="question">
+<p>4. আমাদের জাতীয় ক্যালেন্ডারের প্রথম মাস কী?</p>
+<label><input type="radio" name="q4" value="A"> বৈশাখ</label>
+<label><input type="radio" name="q4" value="B"> ফাল্গুন</label>
+<label><input type="radio" name="q4" value="C"> চৈত্র</label>
+<label><input type="radio" name="q4" value="D"> কার্তিক</label>
+</div>
+
+<!-- Q5 -->
+<div class="question">
+<p>5. অতীতের অবশেষ সংক্রান্ত বিদ্যাকে বলে-</p>
+<label><input type="radio" name="q5" value="A"> Biography</label>
+<label><input type="radio" name="q5" value="B"> Archeology</label>
+<label><input type="radio" name="q5" value="C"> Cartology</label>
+<label><input type="radio" name="q5" value="D"> কোনোটিই নয়</label>
+</div>
+
+<!-- Q6 -->
+<div class="question">
+<p>6. প্রথম কোন্ ভারতীয় মহিলা অলিম্পিকের একক প্রতিযোগিতার ফাইনালে পৌঁছান?</p>
+<label><input type="radio" name="q6" value="A"> পি টি উষা</label>
+<label><input type="radio" name="q6" value="B"> আরতি সাহা</label>
+<label><input type="radio" name="q6" value="C"> শাইনি অ্যাব্রাহান</label>
+<label><input type="radio" name="q6" value="D"> এম ডি বালসম্মা</label>
+</div>
+
+<!-- Q7 -->
+<div class="question">
+<p>7. প্রথম কোন্ ভারতীয় একাকী বিমান চালনা করেন?</p>
+<label><input type="radio" name="q7" value="A"> অর্জন সিং</label>
+<label><input type="radio" name="q7" value="B"> রাকেশ শর্মা</label>
+<label><input type="radio" name="q7" value="C"> জে আর ডি টাটা</label>
+<label><input type="radio" name="q7" value="D"> জামশেদজি টাটা</label>
+</div>
+
+<!-- Q8 -->
+<div class="question">
+<p>8. হিরোশিমায় নিক্ষিপ্ত প্রথম পরমাণু বোমার নাম কী?</p>
+<label><input type="radio" name="q8" value="A"> ফ্যাট বয়</label>
+<label><input type="radio" name="q8" value="B"> লিটল বয়</label>
+<label><input type="radio" name="q8" value="C"> ফ্যাট ম্যান</label>
+<label><input type="radio" name="q8" value="D"> লিটল ম্যান</label>
+</div>
+
+<!-- Q9 -->
+<div class="question">
+<p>9. দক্ষিণ আফ্রিকার প্রচলিত মুদ্রা হল-</p>
+<label><input type="radio" name="q9" value="A"> ইউরো</label>
+<label><input type="radio" name="q9" value="B"> কিয়াত</label>
+<label><input type="radio" name="q9" value="C"> র‍্যান্ড</label>
+<label><input type="radio" name="q9" value="D"> লিরা</label>
+</div>
+
+<!-- Q10 -->
+<div class="question">
+<p>10. রাষ্ট্রসংঘের সাধারণ সভার প্রথম মহিলা সভাপতি কে?</p>
+<label><input type="radio" name="q10" value="A"> সরোজিনী নাইডু</label>
+<label><input type="radio" name="q10" value="B"> বিজয়লক্ষ্মী পণ্ডিত</label>
+<label><input type="radio" name="q10" value="C"> সুচেতা কৃপালিনী</label>
+<label><input type="radio" name="q10" value="D"> রাজকুমারী অমৃত কৌর</label>
+</div>
+
+<!-- Q11 -->
+<div class="question">
+<p>11. প্রথম কোন্ মহিলা জ্ঞানপীঠ পুরস্কার পান?</p>
+<label><input type="radio" name="q11" value="A"> আশাপূর্ণা দেবী</label>
+<label><input type="radio" name="q11" value="B"> ঝুম্পা লাহিড়ী</label>
+<label><input type="radio" name="q11" value="C"> মহাদেবী বর্মা</label>
+<label><input type="radio" name="q11" value="D"> কেউ নন</label>
+</div>
+
+<!-- Q12 -->
+<div class="question">
+<p>12. ডেনমার্কের রাজধানী হল-</p>
+<label><input type="radio" name="q12" value="A"> কোপেনহেগেন</label>
+<label><input type="radio" name="q12" value="B"> ওডেনস</label>
+<label><input type="radio" name="q12" value="C"> আলবার্গ</label>
+<label><input type="radio" name="q12" value="D"> র‍্যান্ডার্স</label>
+</div>
+
+<!-- Q13 -->
+<div class="question">
+<p>13. ‘সাহিত্য অকাদেমি’ কোথায় অবস্থিত?</p>
+<label><input type="radio" name="q13" value="A"> মুম্বই</label>
+<label><input type="radio" name="q13" value="B"> চেন্নাই</label>
+<label><input type="radio" name="q13" value="C"> নিউ দিল্লি</label>
+<label><input type="radio" name="q13" value="D"> কলকাতা</label>
+</div>
+
+<!-- Q14 -->
+<div class="question">
+<p>14. প্রথম কোন্ মহিলা মাউন্ট এভারেস্ট জয় করেন?</p>
+<label><input type="radio" name="q14" value="A"> বাচেন্দ্রি পাল</label>
+<label><input type="radio" name="q14" value="B"> সু স্বরথি</label>
+<label><input type="radio" name="q14" value="C"> কামি রিটা</label>
+<label><input type="radio" name="q14" value="D"> রোকো ওন</label>
+</div>
+
+<!-- Q15 -->
+<div class="question">
+<p>15. Philology হল-</p>
+<label><input type="radio" name="q15" value="A"> স্বাস্থ্য-সংক্রান্ত বিদ্যা</label>
+<label><input type="radio" name="q15" value="B"> পেশি-সংক্রান্ত বিদ্যা</label>
+<label><input type="radio" name="q15" value="C"> ভাষা-সংক্রান্ত বিদ্যা</label>
+<label><input type="radio" name="q15" value="D"> চিকিৎসা-সংক্রান্ত বিদ্যা</label>
+</div>
+
+<!-- Q16 -->
+<div class="question">
+<p>16. ‘বিজয় স্তম্ভ’ কোথায় অবস্থিত?</p>
+<label><input type="radio" name="q16" value="A"> আগ্রা</label>
+<label><input type="radio" name="q16" value="B"> চিত্তোরগড়</label>
+<label><input type="radio" name="q16" value="C"> দিল্লি</label>
+<label><input type="radio" name="q16" value="D"> জয়পুর</label>
+</div>
+
+<!-- Q17 -->
+<div class="question">
+<p>17. Indian School of Mines কোথায় অবস্থিত?</p>
+<label><input type="radio" name="q17" value="A"> রাঁচি</label>
+<label><input type="radio" name="q17" value="B"> ধানবাদ</label>
+<label><input type="radio" name="q17" value="C"> জামশেদপুর</label>
+<label><input type="radio" name="q17" value="D"> বোকারো</label>
+</div>
+
+<!-- Q18 -->
+<div class="question">
+<p>18. ভারত ও পাকিস্তানের বিভাজনকারী রেখা কোনটি?</p>
+<label><input type="radio" name="q18" value="A"> ডুরান্ড লাইন</label>
+<label><input type="radio" name="q18" value="B"> র‍্যাডক্লিফ লাইন</label>
+<label><input type="radio" name="q18" value="C"> ম্যাকমোহন লাইন</label>
+<label><input type="radio" name="q18" value="D"> ৩৮° অক্ষরেখা</label>
+</div>
+
+<!-- Q19 -->
+<div class="question">
+<p>19. পৃথিবীর ক্ষুদ্রতম রাষ্ট্র কোনটি?</p>
+<label><input type="radio" name="q19" value="A"> মোনাকো</label>
+<label><input type="radio" name="q19" value="B"> ভ্যাটিকান সিটি</label>
+<label><input type="radio" name="q19" value="C"> নাউরু</label>
+<label><input type="radio" name="q19" value="D"> মালদ্বীপ</label>
+</div>
+
+<!-- Q20 -->
+<div class="question">
+<p>20. চিনের রাজধানী হল-</p>
+<label><input type="radio" name="q20" value="A"> সাংহাই</label>
+<label><input type="radio" name="q20" value="B"> বেজিং</label>
+<label><input type="radio" name="q20" value="C"> হংকং</label>
+<label><input type="radio" name="q20" value="D"> উহান</label>
+</div>
+
+<!-- Q21 -->
+<div class="question">
+<p>21. পৃথিবীর উচ্চতম বিল্ডিং হল-</p>
+<label><input type="radio" name="q21" value="A"> আইফেল টাওয়ার</label>
+<label><input type="radio" name="q21" value="B"> বুর্জ খলিফা</label>
+<label><input type="radio" name="q21" value="C"> এম্পায়ার স্টেট</label>
+<label><input type="radio" name="q21" value="D"> তাইপে ১০১</label>
+</div>
+
+<!-- Q22 -->
+<div class="question">
+<p>22. নাইরোবি কোন্ রাষ্ট্রের রাজধানী?</p>
+<label><input type="radio" name="q22" value="A"> উগান্ডা</label>
+<label><input type="radio" name="q22" value="B"> কেনিয়া</label>
+<label><input type="radio" name="q22" value="C"> তানজানিয়া</label>
+<label><input type="radio" name="q22" value="D"> নাইজেরিয়া</label>
+</div>
+
+<!-- Q23 -->
+<div class="question">
+<p>23. রেশমকীট প্রতিপালনের বিদ্যাকে কী বলে?</p>
+<label><input type="radio" name="q23" value="A"> Apiculture</label>
+<label><input type="radio" name="q23" value="B"> Sericulture</label>
+<label><input type="radio" name="q23" value="C"> Horticulture</label>
+<label><input type="radio" name="q23" value="D"> Floriculture</label>
+</div>
+
+<!-- Q24 -->
+<div class="question">
+<p>24. আর কে লক্ষ্মণ ছিলেন একজন বিখ্যাত-</p>
+<label><input type="radio" name="q24" value="A"> সাহিত্যিক</label>
+<label><input type="radio" name="q24" value="B"> ব্যঙ্গচিত্রকার</label>
+<label><input type="radio" name="q24" value="C"> সাংবাদিক</label>
+<label><input type="radio" name="q24" value="D"> রাজনীতিবিদ</label>
+</div>
+
+<!-- Q25 -->
+<div class="question">
+<p>25. ভারতের সর্বোচ্চ অসামরিক পুরস্কার হল-</p>
+<label><input type="radio" name="q25" value="A"> পদ্মভূষণ</label>
+<label><input type="radio" name="q25" value="B"> পদ্মশ্রী</label>
+<label><input type="radio" name="q25" value="C"> ভারতরত্ন</label>
+<label><input type="radio" name="q25" value="D"> পদ্মবিভূষণ</label>
+</div>
+</div>
+
+<button type="button" onclick="submitTest()">Submit Test</button>
+</form>
+
+<div id="result" class="result"></div>
+</div>
+
+<script>
+/* TIMER */
+let time=20*60;
+let timer=setInterval(()=>{
+ let m=Math.floor(time/60);
+ let s=time%60; s=s<10?"0"+s:s;
+ document.getElementById("timer").innerHTML="Time Left: "+m+":"+s;
+ time--;
+ if(time<0){clearInterval(timer);submitTest();}
+},1000);
+
+/* ANSWERS */
+const answers={
+  q1:"D", q2:"B", q3:"B", q4:"A", q5:"B",
+  q6:"A", q7:"C", q8:"B", q9:"C", q10:"B",
+  q11:"A", q12:"A", q13:"C", q14:"A", q15:"C",
+  q16:"B", q17:"B", q18:"B", q19:"B", q20:"B",
+  q21:"B", q22:"B", q23:"B", q24:"B", q25:"C"
+};
+
+function submitTest(){
+ clearInterval(timer);
+ let correct=0, wrong=0;
+
+ for(let q in answers){
+  let right=answers[q];
+  let opts=document.querySelectorAll(`input[name="${q}"]`);
+  opts.forEach(o=>{
+    let label=o.parentElement;
+    if(o.value===right) label.classList.add("correct");
+    if(o.checked && o.value!==right){
+      label.classList.add("wrong"); wrong++;
+    }
+    if(o.checked && o.value===right) correct++;
+    o.disabled=true;
+  });
+ }
+
+ let negative=Math.floor(wrong/3);
+ let score=correct-negative;
+ let status=score>=15.5
+ ? "<span style='color:green'>PASS</span>"
+ : "<span style='color:red'>FAIL</span>";
+
+ document.getElementById("result").innerHTML=
+ `Correct: ${correct} | Wrong: ${wrong}<br>
+  Final Score: ${score}<br>Status: ${status}`;
+}
+</script>
+</body>
+</html>

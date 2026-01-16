@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<title>Root Learn | Mathematics Mock Test</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+  font-family:Poppins, Arial, sans-serif;
+  background:#e9eef3;
+  margin:0;
+}
+.header{
+  background:linear-gradient(135deg,#003366,#0055aa);
+  color:white;
+  text-align:center;
+  padding:18px;
+}
+.nav{
+  background:white;
+  text-align:center;
+  padding:10px;
+  border-bottom:1px solid #ccc;
+}
+.nav a{
+  text-decoration:none;
+  margin:0 6px;
+  font-weight:600;
+  color:#003366;
+}
+.nav a:hover{color:#d35400}
+
+#timer{
+  text-align:center;
+  font-size:18px;
+  font-weight:bold;
+  margin:15px;
+}
+
+.content{
+  max-width:900px;
+  margin:20px auto;
+  background:white;
+  padding:25px;
+  border-radius:10px;
+  box-shadow:0 4px 15px rgba(0,0,0,.1);
+}
+
+.question{
+  background:#f9fbff;
+  border-left:5px solid #003366;
+  padding:15px;
+  border-radius:8px;
+  margin-bottom:15px;
+}
+.question p{font-weight:600}
+
+.options label{
+  display:block;
+  padding:6px 10px;
+  border-radius:5px;
+  cursor:pointer;
+}
+.options label:hover{background:#eef4ff}
+
+.correct{background:#d4f7d4}
+.wrong{background:#f9d6d6}
+
+button{
+  display:block;
+  margin:25px auto;
+  padding:12px 35px;
+  background:#003366;
+  color:white;
+  border:none;
+  border-radius:6px;
+  font-size:16px;
+  cursor:pointer;
+}
+button:hover{background:#0055aa}
+
+.result{
+  margin-top:20px;
+  padding:15px;
+  font-size:18px;
+  font-weight:bold;
+  border-radius:8px;
+  background:#eef9f0;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+<h2>Mathematics Mock Test</h2>
+<p>Full Marks: 25 | Cut-off: 15.50 | Negative: 3 Wrong = −1</p>
+</div>
+
+<div class="nav">
+<a href="mmt1.html">Mathematics Mock 1</a> |
+<a href="mmt2.html">Mathematics Mock 2</a> |
+<a href="mmt3.html">Mathematics Mock 3</a> |
+<a href="mmt4.html">Mathematics Mock 4</a> |
+<a href="mmt5.html">Mathematics Mock 5</a>
+</div>
+
+<div id="timer">Time Left: 20:00</div>
+
+<div class="content">
+<form id="testForm">
+
+
+<!-- Question 1 -->
+<div class="question">
+  <p>১. দুটি সংকর ধাতুতে তামা ও দস্তার অনুপাত যথাক্রমে ৫:২ এবং ৮:৫। এই দুই সংকর ধাতু কী অনুপাতে মেশালে নতুন মিশ্রণে তামা ও দস্তার অনুপাত ৯:৪ হবে?</p>
+  <label><input type="radio" name="q1" value="A"> ৭:২</label>
+  <label><input type="radio" name="q1" value="B"> ৩:৭</label>
+  <label><input type="radio" name="q1" value="C"> ২:৭</label>
+  <label><input type="radio" name="q1" value="D"> ৫:৩</label>
+</div>
+
+<!-- Question 2 -->
+<div class="question">
+  <p>২. একটি ব্যাগে ১ টাকা, ৫০ পয়সা ও ২৫ পয়সার মুদ্রার মূল্যের অনুপাত ৩০:১১:৭ এবং মোট মুদ্রার সংখ্যা ৪৮০টি। ৫০ পয়সার মুদ্রার সংখ্যা কত?</p>
+  <label><input type="radio" name="q2" value="A"> ১২০</label>
+  <label><input type="radio" name="q2" value="B"> ১৩২</label>
+  <label><input type="radio" name="q2" value="C"> ১৫০</label>
+  <label><input type="radio" name="q2" value="D"> ১০০</label>
+</div>
+
+<!-- Question 3 -->
+<div class="question">
+  <p>৩. A, B এবং C এর আয়ের অনুপাত ৭:৯:১২ এবং তাদের ব্যয়ের অনুপাত ৮:৯:১৫। যদি A তার আয়ের ১/৪ অংশ সঞ্চয় করে, তবে A, B এবং C-এর সঞ্চয়ের অনুপাত কত?</p>
+  <label><input type="radio" name="q3" value="A"> ৫৬:৯৯:৬৯</label>
+  <label><input type="radio" name="q3" value="B"> ৬৯:৫৬:৪৮</label>
+  <label><input type="radio" name="q3" value="C"> ৫৬:৬৯:৯৯</label>
+  <label><input type="radio" name="q3" value="D"> ৯৯:৬৯:৫৬</label>
+</div>
+
+<!-- Question 4 -->
+<div class="question">
+  <p>৪. একটি বিদ্যালয়ে বালক ও বালিকার অনুপাত ৫:৩। যদি ১৬% বালক এবং ৮% বালিকা বৃত্তি পায়, তবে কত শতাংশ শিক্ষার্থী বৃত্তি পায় না?</p>
+  <label><input type="radio" name="q4" value="A"> ৮৫%</label>
+  <label><input type="radio" name="q4" value="B"> ৮৭%</label>
+  <label><input type="radio" name="q4" value="C"> ৮৯%</label>
+  <label><input type="radio" name="q4" value="D"> ৯২%</label>
+</div>
+
+<!-- Question 5 -->
+<div class="question">
+  <p>৫. x, y, z তিনটি সংখ্যার যোগফল ৯০। যদি x:y = ২:৩ এবং y:z = ৫:৮ হয়, তবে z এর মান কত?</p>
+  <label><input type="radio" name="q5" value="A"> ২৫</label>
+  <label><input type="radio" name="q5" value="B"> ৩০</label>
+  <label><input type="radio" name="q5" value="C"> ৪৮</label>
+  <label><input type="radio" name="q5" value="D"> ৪০</label>
+</div>
+
+<!-- Question 6 -->
+<div class="question">
+  <p>৬. এক ব্যক্তির বেতন প্রথমে ২০% বৃদ্ধি পেল এবং পরে ১০% হ্রাস পেল। তার বর্তমান বেতন ১০,৮০০ টাকা হলে প্রাথমিক বেতন কত ছিল?</p>
+  <label><input type="radio" name="q6" value="A"> ৯,০০০</label>
+  <label><input type="radio" name="q6" value="B"> ১০,০০০</label>
+  <label><input type="radio" name="q6" value="C"> ৮,৫০০</label>
+  <label><input type="radio" name="q6" value="D"> ৯,৫০০</label>
+</div>
+
+<!-- Question 7 -->
+<div class="question">
+  <p>৭. একটি পরীক্ষায় রাম ৩০% নম্বর পেয়ে ১৫ নম্বরের জন্য ফেল করে এবং শ্যাম ৪০% নম্বর পেয়ে পাস নম্বর থেকে ৩৫ বেশি পায়। পরীক্ষায় পাসের শতাংশ কত?</p>
+  <label><input type="radio" name="q7" value="A"> ৩৩%</label>
+  <label><input type="radio" name="q7" value="B"> ৩৫%</label>
+  <label><input type="radio" name="q7" value="C"> ৪০%</label>
+  <label><input type="radio" name="q7" value="D"> ৪২%</label>
+</div>
+
+<!-- Question 8 -->
+<div class="question">
+  <p>৮. চালের দাম ২৫% বৃদ্ধি পাওয়ায় এক পরিবারকে চালের ব্যবহার কত শতাংশ কমাতে হবে যাতে খরচ অপরিবর্তিত থাকে?</p>
+  <label><input type="radio" name="q8" value="A"> ২০%</label>
+  <label><input type="radio" name="q8" value="B"> ২৫%</label>
+  <label><input type="radio" name="q8" value="C"> ১৬.৬৬%</label>
+  <label><input type="radio" name="q8" value="D"> ৩০%</label>
+</div>
+
+<!-- Question 9 -->
+<div class="question">
+  <p>৯. একটি শহরের জনসংখ্যা প্রতি বছর ৫% হারে বৃদ্ধি পায়। বর্তমানে জনসংখ্যা ৯২,৬১০ জন হলে ৩ বছর আগে জনসংখ্যা কত ছিল?</p>
+  <label><input type="radio" name="q9" value="A"> ৮০,০০০</label>
+  <label><input type="radio" name="q9" value="B"> ৮৫,০০০</label>
+  <label><input type="radio" name="q9" value="C"> ৯০,০০০</label>
+  <label><input type="radio" name="q9" value="D"> ৭৮,০০০</label>
+</div>
+
+<!-- Question 10 -->
+<div class="question">
+  <p>১০. একটি পাত্রে ৮০ লিটার দুধ আছে। ৮ লিটার দুধ তুলে নিয়ে সমপরিমাণ জল মেশানো হলো। এই প্রক্রিয়া আরও দুবার করা হলো। বর্তমানে পাত্রে কত লিটার দুধ আছে?</p>
+  <label><input type="radio" name="q10" value="A"> ৫৮.৩২</label>
+  <label><input type="radio" name="q10" value="B"> ৬০</label>
+  <label><input type="radio" name="q10" value="C"> ৫২.৪৮</label>
+  <label><input type="radio" name="q10" value="D"> ৬৬.৪৫</label>
+</div>
+
+<!-- Question 11 -->
+<div class="question">
+  <p>১১. A এবং B যথাক্রমে ৫০,০০০ টাকা এবং ৪৫,০০০ টাকা বিনিয়োগ করে একটি ব্যবসা শুরু করে। ৪ মাস পর A তার অর্ধেক মূলধন তুলে নেয় এবং B একই সময়ে তার মূলধনের ১/৩ অংশ তুলে নেয়। C ৭০,০০০ টাকা দিয়ে ৬ মাস পর ব্যবসায় যোগ দেয়। বছরের শেষে লাভের অনুপাত কত হবে?</p>
+  <label><input type="radio" name="q11" value="A"> ২৫:২৪:৩৫</label>
+  <label><input type="radio" name="q11" value="B"> ২০:১৮:২১</label>
+  <label><input type="radio" name="q11" value="C"> ৪৫:৪২:৫৬</label>
+  <label><input type="radio" name="q11" value="D"> ৪৩:৪০:৫৬</label>
+</div>
+
+<!-- Question 12 -->
+<div class="question">
+  <p>১২. একটি যৌথ ব্যবসায় A-র মূলধন B-র দ্বিগুণ এবং B-র মূলধন C-র তিনগুণ। তাদের লাভের অনুপাত কত?</p>
+  <label><input type="radio" name="q12" value="A"> ৬:৩:১</label>
+  <label><input type="radio" name="q12" value="B"> ১:৩:৬</label>
+  <label><input type="radio" name="q12" value="C"> ৩:২:১</label>
+  <label><input type="radio" name="q12" value="D"> ৫:৩:২</label>
+</div>
+
+<!-- Question 13 -->
+<div class="question">
+  <p>১৩. A, B এবং C একটি ব্যবসায় ৩:৫:৭ অনুপাতে মূলধন বিনিয়োগ করে। যদি তাদের বিনিয়োগের সময়ের অনুপাত ৪:৩:২ হয়, তবে লাভের অনুপাত কত?</p>
+  <label><input type="radio" name="q13" value="A"> ১২:১৫:১৪</label>
+  <label><input type="radio" name="q13" value="B"> ৩:৫:৭</label>
+  <label><input type="radio" name="q13" value="C"> ৭:৫:৩</label>
+  <label><input type="radio" name="q13" value="D"> ১০:১২:১৫</label>
+</div>
+
+<!-- Question 14 -->
+<div class="question">
+  <p>১৪. A এবং B একটি ব্যবসায় অংশীদার। A মূলধনের ১/৩ অংশ ৯ মাসের জন্য বিনিয়োগ করে এবং B লাভের ২/৫ অংশ পায়। B-র মূলধন কত সময়ের জন্য বিনিয়োগ করা হয়েছিল?</p>
+  <label><input type="radio" name="q14" value="A"> ৬ মাস</label>
+  <label><input type="radio" name="q14" value="B"> ৪ মাস</label>
+  <label><input type="radio" name="q14" value="C"> ৯ মাস</label>
+  <label><input type="radio" name="q14" value="D"> ৫ মাস</label>
+</div>
+
+<!-- Question 15 -->
+<div class="question">
+  <p>১৫. একটি ব্যবসায় মোট লাভের পরিমাণ ৩,০০০ টাকা। A পায় মূলধনের ১/৪ অংশ। বাকি লাভ B এবং C-এর মধ্যে ২:১ অনুপাতে ভাগ করা হলে C কত টাকা পাবে?</p>
+  <label><input type="radio" name="q15" value="A"> ৫০০</label>
+  <label><input type="radio" name="q15" value="B"> ৭৫০</label>
+  <label><input type="radio" name="q15" value="C"> ১,০০০</label>
+  <label><input type="radio" name="q15" value="D"> ১,৫০০</label>
+</div>
+
+<!-- Question 16 -->
+<div class="question">
+  <p>১৬. কোনো আসল সরল সুদে ৫ বছরে দ্বিগুণ হলে, কত বছরে তা আট গুণ হবে?</p>
+  <label><input type="radio" name="q16" value="A"> ২০ বছর</label>
+  <label><input type="radio" name="q16" value="B"> ২৫ বছর</label>
+  <label><input type="radio" name="q16" value="C"> ৩৫ বছর</label>
+  <label><input type="radio" name="q16" value="D"> ১৫ বছর</label>
+</div>
+
+<!-- Question 17 -->
+<div class="question">
+  <p>১৭. এক ব্যক্তি ৩:৪:৫ অনুপাতে তিনভাগ টাকা ৫%, ১০% এবং ১২% সরল সুদে বিনিয়োগ করেন। বছরের শেষে মোট সুদ ২,৫৮০ টাকা হলে, মোট আসল কত?</p>
+  <label><input type="radio" name="q17" value="A"> ২৪,০০০</label>
+  <label><input type="radio" name="q17" value="B"> ৩০,০০০</label>
+  <label><input type="radio" name="q17" value="C"> ৩৬,০০০</label>
+  <label><input type="radio" name="q17" value="D"> ৪৮,০০০</label>
+</div>
+
+<!-- Question 18 -->
+<div class="question">
+  <p>১৮. বার্ষিক সুদের হার ১২% থেকে কমে ১০% হওয়ায় এক ব্যক্তির বার্ষিক আয় ৫০০ টাকা কমে গেল। ওই ব্যক্তির আসল কত ছিল?</p>
+  <label><input type="radio" name="q18" value="A"> ২০,০০০</label>
+  <label><input type="radio" name="q18" value="B"> ২৫,০০০</label>
+  <label><input type="radio" name="q18" value="C"> ৩০,০০০</label>
+  <label><input type="radio" name="q18" value="D"> ১৫,০০০</label>
+</div>
+
+<!-- Question 19 -->
+<div class="question">
+  <p>১৯. কোনো মূলধন ৪ বছরে সুদে-আসলে ১,২৪০ টাকা এবং ১০ বছরে সুদে-আসলে ১,৬০০ টাকা হয়। আসলের পরিমাণ কত?</p>
+  <label><input type="radio" name="q19" value="A"> ১,০০০ টাকা</label>
+  <label><input type="radio" name="q19" value="B"> ৮০০ টাকা</label>
+  <label><input type="radio" name="q19" value="C"> ৯০০ টাকা</label>
+  <label><input type="radio" name="q19" value="D"> ১,১০০ টাকা</label>
+</div>
+
+<!-- Question 20 -->
+<div class="question">
+  <p>২০. বার্ষিক ৫% হারে কত বছরে ৩,০০০ টাকার সুদ ৪৫০ টাকা হবে?</p>
+  <label><input type="radio" name="q20" value="A"> ২ বছর</label>
+  <label><input type="radio" name="q20" value="B"> ৩ বছর</label>
+  <label><input type="radio" name="q20" value="C"> ৪ বছর</label>
+  <label><input type="radio" name="q20" value="D"> ৫ বছর</label>
+</div>
+
+<!-- Question 21 -->
+<div class="question">
+  <p>২১. একটি পরীক্ষায় উত্তীর্ণ ও অনুত্তীর্ণের অনুপাত ৫:২। যদি পরীক্ষার্থীর সংখ্যা ৫০ জন কম হতো এবং ২ জন কম অনুত্তীর্ণ হতো, তবে অনুপাত হতো ৯:৪। মোট পরীক্ষার্থীর সংখ্যা কত?</p>
+  <label><input type="radio" name="q21" value="A"> ১৪০</label>
+  <label><input type="radio" name="q21" value="B"> ১৫৫</label>
+  <label><input type="radio" name="q21" value="C"> ১৫০</label>
+  <label><input type="radio" name="q21" value="D"> ১৭৫</label>
+</div>
+
+<!-- Question 22 -->
+<div class="question">
+  <p>২২. দুটি সংখ্যার যোগফল তাদের বিয়োগফলের ৪০%। সংখ্যা দুটির অনুপাত কত?</p>
+  <label><input type="radio" name="q22" value="A"> ৭:৩</label>
+  <label><input type="radio" name="q22" value="B"> ৩:৭</label>
+  <label><input type="radio" name="q22" value="C"> ২:৫</label>
+  <label><input type="radio" name="q22" value="D"> ৫:২</label>
+</div>
+
+<!-- Question 23 -->
+<div class="question">
+  <p>২৩. A-র আয়ের ৫% = B-র আয়ের ১৫% এবং B-র আয়ের ১০% = C-র আয়ের ২০%। যদি C-র আয় ২,০০০ টাকা হয়, তবে তিনজনের মোট আয় কত?</p>
+  <label><input type="radio" name="q23" value="A"> ১৮,০০০</label>
+  <label><input type="radio" name="q23" value="B"> ১৪,০০০</label>
+  <label><input type="radio" name="q23" value="C"> ২০,০০০</label>
+  <label><input type="radio" name="q23" value="D"> ১২,০০০</label>
+</div>
+
+<!-- Question 24 -->
+<div class="question">
+  <p>২৪. ৮,০০০ টাকা দুটি অংশে ভাগ করে যথাক্রমে ২১% এবং ৩৬% সুদে ধার দেওয়া হলো। বছর শেষে গড় সুদের হার ৩০% হলে, প্রথম অংশটি কত?</p>
+  <label><input type="radio" name="q24" value="A"> ৩,২০০</label>
+  <label><input type="radio" name="q24" value="B"> ৪,৮০০</label>
+  <label><input type="radio" name="q24" value="C"> ৫,০০০</label>
+  <label><input type="radio" name="q24" value="D"> ৪,০০০</label>
+</div>
+
+<!-- Question 25 -->
+<div class="question">
+  <p>২৫. একটি গরু এবং একটি ঘোড়া প্রত্যেকটি ১২,০০০ টাকায় বিক্রি করা হলো। গরুতে ২০% লাভ এবং ঘোড়াতে ২০% ক্ষতি হলে, মোটের ওপর কত লাভ বা ক্ষতি হলো?</p>
+  <label><input type="radio" name="q25" value="A"> ১,০০০ টাকা ক্ষতি</label>
+  <label><input type="radio" name="q25" value="B"> ১,০০০ টাকা লাভ</label>
+  <label><input type="radio" name="q25" value="C"> ১,৫০০ টাকা ক্ষতি</label>
+  <label><input type="radio" name="q25" value="D"> কোনো লাভ বা ক্ষতি নেই</label>
+</div>
+
+   
+
+<button type="button" onclick="submitTest()">Submit Test</button>
+</form>
+
+<div id="result" class="result"></div>
+</div>
+
+<script>
+let time=20*60;
+let timer=setInterval(()=>{
+ let m=Math.floor(time/60);
+ let s=time%60; s=s<10?"0"+s:s;
+ document.getElementById("timer").innerHTML="Time Left: "+m+":"+s;
+ time--;
+ if(time<0){clearInterval(timer);submitTest();}
+},1000);
+const answers = {
+ q1:"C",
+ q2:"B",
+ q3:"C",
+ q4:"B",
+ q5:"C",
+ q6:"B",
+ q7:"A",
+ q8:"A",
+ q9:"A",
+ q10:"A",
+ q11:"D",
+ q12:"A",
+ q13:"A",
+ q14:"A",
+ q15:"B",
+ q16:"C",
+ q17:"A",
+ q18:"B",
+ q19:"A",
+ q20:"B",
+ q21:"B",
+ q22:"A",
+ q23:"A",
+ q24:"A",
+ q25:"A"
+};
+
+
+function submitTest(){
+ clearInterval(timer);
+ let correct=0, wrong=0;
+
+ for(let q in answers){
+  let right=answers[q];
+  let opts=document.querySelectorAll(`input[name="${q}"]`);
+  opts.forEach(o=>{
+    let label=o.parentElement;
+    if(o.value===right) label.classList.add("correct");
+    if(o.checked && o.value!==right){
+      label.classList.add("wrong"); wrong++;
+    }
+    if(o.checked && o.value===right) correct++;
+    o.disabled=true;
+  });
+ }
+
+ let negative=Math.floor(wrong/3);
+ let score=correct-negative;
+ let status=score>=15.5
+ ? "<span style='color:green'>PASS</span>"
+ : "<span style='color:red'>FAIL</span>";
+
+ document.getElementById("result").innerHTML=
+ `Correct: ${correct} | Wrong: ${wrong}<br>
+  Final Score: ${score}<br>Status: ${status}`;
+}
+</script>
+
+</body>
+</html>

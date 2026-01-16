@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<title>Root Learn | GI Mock Test</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+  font-family:Poppins, Arial, sans-serif;
+  background:#e9eef3;
+  margin:0;
+}
+.header{
+  background:linear-gradient(135deg,#003366,#0055aa);
+  color:white;
+  text-align:center;
+  padding:18px;
+}
+.nav{
+  background:white;
+  text-align:center;
+  padding:10px;
+  border-bottom:1px solid #ccc;
+}
+.nav a{
+  text-decoration:none;
+  margin:0 6px;
+  font-weight:600;
+  color:#003366;
+}
+.nav a:hover{color:#d35400}
+
+#timer{
+  text-align:center;
+  font-size:18px;
+  font-weight:bold;
+  margin:15px;
+}
+
+.content{
+  max-width:900px;
+  margin:20px auto;
+  background:white;
+  padding:25px;
+  border-radius:10px;
+  box-shadow:0 4px 15px rgba(0,0,0,.1);
+}
+
+.question{
+  background:#f9fbff;
+  border-left:5px solid #003366;
+  padding:15px;
+  border-radius:8px;
+  margin-bottom:15px;
+}
+.question p{font-weight:600}
+
+.options label{
+  display:block;
+  padding:6px 10px;
+  border-radius:5px;
+  cursor:pointer;
+}
+.options label:hover{background:#eef4ff}
+
+.correct{background:#1dc01d}
+.wrong{background:hsl(0, 95%, 47%)}
+
+button{
+  display:block;
+  margin:25px auto;
+  padding:12px 35px;
+  background:#003366;
+  color:white;
+  border:none;
+  border-radius:6px;
+  font-size:16px;
+  cursor:pointer;
+}
+button:hover{background:#0055aa}
+
+.result{
+  margin-top:20px;
+  padding:15px;
+  font-size:18px;
+  font-weight:bold;
+  border-radius:8px;
+  background:#eef9f0;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+<h2>General Intelligence and Reasoning Mock Test</h2>
+<p>Full Marks: 25 | Cut-off: 15.50 | Negative: 3 Wrong = −1</p>
+</div>
+
+<div class="nav">
+<a href="imt1.html">General Intelligence and Reasoning Mock 1</a> |
+<a href="imt1.html">General Intelligence and Reasoning Mock 2</a> |
+<a href="imt3.html">General Intelligence and Reasoning Mock 3</a> |
+<a href="imt4.html">General Intelligence and Reasoning Mock 4</a> |
+<a href="imt5.html">General Intelligence and Reasoning Mock 5</a>
+</div>
+
+<div id="timer">Time Left: 20:00</div>
+
+<div class="content">
+<form id="testForm">
+
+
+<!-- Q1 -->
+<div class="question">
+<p>1. ৭, ২১, ৬৩, ১৮৯, ?</p>
+<label><input type="radio" name="q1" value="A"> ৩৭৮</label>
+<label><input type="radio" name="q1" value="B"> ৫৬৭</label>
+<label><input type="radio" name="q1" value="C"> ৩৭৯</label>
+<label><input type="radio" name="q1" value="D"> ৪৯৬</label>
+</div>
+
+<!-- Q2 -->
+<div class="question">
+<p>2. উত্তর যদি দক্ষিণ হয়, তবে পূর্ব কী হবে?</p>
+<label><input type="radio" name="q2" value="A"> পশ্চিম</label>
+<label><input type="radio" name="q2" value="B"> উত্তর</label>
+<label><input type="radio" name="q2" value="C"> দক্ষিণ</label>
+<label><input type="radio" name="q2" value="D"> পূর্ব</label>
+</div>
+
+<!-- Q3 -->
+<div class="question">
+<p>3. ১৯ : ৩৭ :: ২৯ : ?</p>
+<label><input type="radio" name="q3" value="A"> ৫৮</label>
+<label><input type="radio" name="q3" value="B"> ৫৯</label>
+<label><input type="radio" name="q3" value="C"> ৬১</label>
+<label><input type="radio" name="q3" value="D"> ৫৭</label>
+</div>
+
+<!-- Q4 -->
+<div class="question">
+<p>4. A হলো B-এর মা, B হলো C-এর ভাই। A হলো C-এর কে?</p>
+<label><input type="radio" name="q4" value="A"> মা</label>
+<label><input type="radio" name="q4" value="B"> কাকিমা</label>
+<label><input type="radio" name="q4" value="C"> দিদি</label>
+<label><input type="radio" name="q4" value="D"> পিসি</label>
+</div>
+
+<!-- Q5 -->
+<div class="question">
+<p>5. নিচের কোনটি ভিন্ন?</p>
+<label><input type="radio" name="q5" value="A"> ত্রিভুজ</label>
+<label><input type="radio" name="q5" value="B"> আয়তক্ষেত্র</label>
+<label><input type="radio" name="q5" value="C"> বর্গক্ষেত্র</label>
+<label><input type="radio" name="q5" value="D"> ঘনক</label>
+</div>
+
+<!-- Q6 -->
+<div class="question">
+<p>6. ৮টা ২০ মিনিটে ঘণ্টা ও মিনিট কাঁটার মধ্যবর্তী কোণ কত?</p>
+<label><input type="radio" name="q6" value="A"> ১১০°</label>
+<label><input type="radio" name="q6" value="B"> ১২০°</label>
+<label><input type="radio" name="q6" value="C"> ১৩০°</label>
+<label><input type="radio" name="q6" value="D"> ১৪০°</label>
+</div>
+
+<!-- Q7 -->
+<div class="question">
+<p>7. ৬, ১৫, ৩৫, ৭০, ?</p>
+<label><input type="radio" name="q7" value="A"> ১০৫</label>
+<label><input type="radio" name="q7" value="B"> ১২০</label>
+<label><input type="radio" name="q7" value="C"> ১২৬</label>
+<label><input type="radio" name="q7" value="D"> ১৪০</label>
+</div>
+
+<!-- Q8 -->
+<div class="question">
+<p>8. FACE : ৬ :: CUBE : ?</p>
+<label><input type="radio" name="q8" value="A"> ৪</label>
+<label><input type="radio" name="q8" value="B"> ৬</label>
+<label><input type="radio" name="q8" value="C"> ৮</label>
+<label><input type="radio" name="q8" value="D"> ১২</label>
+</div>
+
+<!-- Q9 -->
+<div class="question">
+<p>9. ১লা জানুয়ারি ২০২০ বুধবার হলে ১লা জানুয়ারি ২০২১ কী বার?</p>
+<label><input type="radio" name="q9" value="A"> বৃহস্পতিবার</label>
+<label><input type="radio" name="q9" value="B"> শুক্রবার</label>
+<label><input type="radio" name="q9" value="C"> শনিবার</label>
+<label><input type="radio" name="q9" value="D"> রবিবার</label>
+</div>
+
+<!-- Q10 -->
+<div class="question">
+<p>10. ৩, ৯, ২৭, ?, ২৪৩</p>
+<label><input type="radio" name="q10" value="A"> ৫৪</label>
+<label><input type="radio" name="q10" value="B"> ৮১</label>
+<label><input type="radio" name="q10" value="C"> ১০৮</label>
+<label><input type="radio" name="q10" value="D"> ১২১</label>
+</div>
+
+<!-- Q11 -->
+<div class="question">
+<p>11. A, B, C, D লাইনে দাঁড়িয়ে আছে। B, A-এর ডানে। C, B-এর ডানে। মাঝখানে কে?</p>
+<label><input type="radio" name="q11" value="A"> A</label>
+<label><input type="radio" name="q11" value="B"> B</label>
+<label><input type="radio" name="q11" value="C"> C</label>
+<label><input type="radio" name="q11" value="D"> D</label>
+</div>
+
+<!-- Q12 -->
+<div class="question">
+<p>12. আয়নায় ১১:১০ দেখালে প্রকৃত সময় কত?</p>
+<label><input type="radio" name="q12" value="A"> ১২:৫০</label>
+<label><input type="radio" name="q12" value="B"> ১২:৪০</label>
+<label><input type="radio" name="q12" value="C"> ১:৫০</label>
+<label><input type="radio" name="q12" value="D"> ১:৪০</label>
+</div>
+
+<!-- Q13 -->
+<div class="question">
+<p>13. নিচের কোনটি ভিন্ন?</p>
+<label><input type="radio" name="q13" value="A"> লোহা</label>
+<label><input type="radio" name="q13" value="B"> তামা</label>
+<label><input type="radio" name="q13" value="C"> কাঠ</label>
+<label><input type="radio" name="q13" value="D"> রূপা</label>
+</div>
+
+<!-- Q14 -->
+<div class="question">
+<p>14. ৭ : ৪৯ :: ৯ : ?</p>
+<label><input type="radio" name="q14" value="A"> ৭২</label>
+<label><input type="radio" name="q14" value="B"> ৮১</label>
+<label><input type="radio" name="q14" value="C"> ৬৩</label>
+<label><input type="radio" name="q14" value="D"> ৯০</label>
+</div>
+
+<!-- Q15 -->
+<div class="question">
+<p>15. X হলো Y-এর ভাই, Y হলো Z-এর মা। X হলো Z-এর কে?</p>
+<label><input type="radio" name="q15" value="A"> কাকা</label>
+<label><input type="radio" name="q15" value="B"> মামা</label>
+<label><input type="radio" name="q15" value="C"> বাবা</label>
+<label><input type="radio" name="q15" value="D"> দাদা</label>
+</div>
+
+<!-- Q16 -->
+<div class="question">
+<p>16. ২, ৪, ৮, ১৬, ?</p>
+<label><input type="radio" name="q16" value="A"> ২৪</label>
+<label><input type="radio" name="q16" value="B"> ৩২</label>
+<label><input type="radio" name="q16" value="C"> ৪০</label>
+<label><input type="radio" name="q16" value="D"> ৪৮</label>
+</div>
+
+<!-- Q17 -->
+<div class="question">
+<p>17. ‘REASONING’ শব্দটির দর্পণ প্রতিবিম্ব কোনটি?</p>
+<label><input type="radio" name="q17" value="A"> GNINOSEAR</label>
+<label><input type="radio" name="q17" value="B"> GNINOSAER</label>
+<label><input type="radio" name="q17" value="C"> GNISONAER</label>
+<label><input type="radio" name="q17" value="D"> GNINOCAER</label>
+</div>
+
+<!-- Q18 -->
+<div class="question">
+<p>18. ৪০ : ৫ :: ৬৪ : ?</p>
+<label><input type="radio" name="q18" value="A"> ৮</label>
+<label><input type="radio" name="q18" value="B"> ১০</label>
+<label><input type="radio" name="q18" value="C"> ১২</label>
+<label><input type="radio" name="q18" value="D"> ১৬</label>
+</div>
+
+<!-- Q19 -->
+<div class="question">
+<p>19. আয়নায় ৫:২৫ দেখালে প্রকৃত সময় কত?</p>
+<label><input type="radio" name="q19" value="A"> ৬:৩৫</label>
+<label><input type="radio" name="q19" value="B"> ৭:৩৫</label>
+<label><input type="radio" name="q19" value="C"> ৮:৩৫</label>
+<label><input type="radio" name="q19" value="D"> ৯:৩৫</label>
+</div>
+
+<!-- Q20 -->
+<div class="question">
+<p>20. ১২, ২৮, ৪৮, ৭২, ?</p>
+<label><input type="radio" name="q20" value="A"> ১০০</label>
+<label><input type="radio" name="q20" value="B"> ৯৬</label>
+<label><input type="radio" name="q20" value="C"> ১২০</label>
+<label><input type="radio" name="q20" value="D"> ১১২</label>
+</div>
+
+<!-- Q21 -->
+<div class="question">
+<p>21. নিচের কোনটি ভিন্ন?</p>
+<label><input type="radio" name="q21" value="A"> চোখ</label>
+<label><input type="radio" name="q21" value="B"> কান</label>
+<label><input type="radio" name="q21" value="C"> নাক</label>
+<label><input type="radio" name="q21" value="D"> চুল</label>
+</div>
+
+<!-- Q22 -->
+<div class="question">
+<p>22. A + B মানে A হলো B-এর স্ত্রী, A – B মানে A হলো B-এর মা।  
+তবে P – Q + R মানে কী?</p>
+<label><input type="radio" name="q22" value="A"> P হলো R-এর শাশুড়ি</label>
+<label><input type="radio" name="q22" value="B"> P হলো R-এর মা</label>
+<label><input type="radio" name="q22" value="C"> P হলো R-এর স্ত্রী</label>
+<label><input type="radio" name="q22" value="D"> P হলো R-এর কাকিমা</label>
+</div>
+
+<!-- Q23 -->
+<div class="question">
+<p>23. ৮ : ৬৪ :: ১১ : ?</p>
+<label><input type="radio" name="q23" value="A"> ১২১</label>
+<label><input type="radio" name="q23" value="B"> ১৩২</label>
+<label><input type="radio" name="q23" value="C"> ১৪৪</label>
+<label><input type="radio" name="q23" value="D"> ১৩১</label>
+</div>
+
+<!-- Q24 -->
+<div class="question">
+<p>24. ৬ জন একটি বৃত্তে বসেছে। প্রত্যেকে দুইজনের মুখোমুখি। মোট মুখোমুখি জোড়া কয়টি?</p>
+<label><input type="radio" name="q24" value="A"> ২</label>
+<label><input type="radio" name="q24" value="B"> ৩</label>
+<label><input type="radio" name="q24" value="C"> ৪</label>
+<label><input type="radio" name="q24" value="D"> ৬</label>
+</div>
+
+<!-- Q25 -->
+<div class="question">
+<p>25. ২রা অক্টোবর ১৮৬৯ কী বার ছিল?</p>
+<label><input type="radio" name="q25" value="A"> শনিবার</label>
+<label><input type="radio" name="q25" value="B"> রবিবার</label>
+<label><input type="radio" name="q25" value="C"> সোমবার</label>
+<label><input type="radio" name="q25" value="D"> শুক্রবার</label>
+</div>
+
+
+
+
+
+<button type="button" onclick="submitTest()">Submit Test</button>
+</form>
+
+<div id="result" class="result"></div>
+</div>
+
+<script>
+/* TIMER */
+let time=20*60;
+let timer=setInterval(()=>{
+ let m=Math.floor(time/60);
+ let s=time%60; s=s<10?"0"+s:s;
+ document.getElementById("timer").innerHTML="Time Left: "+m+":"+s;
+ time--;
+ if(time<0){clearInterval(timer);submitTest();}
+},1000);
+
+/* ANSWERS */
+const answers = {
+  q1: "B",   // 76
+  q2: "A",   // 77
+  q3: "D",   // 78
+  q4: "A",   // 79
+  q5: "D",   // 80
+  q6: "C",   // 81
+  q7: "A",   // 82
+  q8: "B",   // 83
+  q9: "B",   // 84
+  q10: "B",  // 85
+  q11: "B",  // 86
+  q12: "A",  // 87
+  q13: "C",  // 88
+  q14: "B",  // 89
+  q15: "B",  // 90
+  q16: "B",  // 91
+  q17: "B", // 92
+  q18: "A",  // 93
+  q19: "A",  // 94
+  q20: "A",  // 95
+  q21: "D",  // 96
+  q22: "A",  // 97
+  q23: "A",  // 98
+  q24: "B",  // 99
+  q25: "A"
+};
+
+
+function submitTest(){
+ clearInterval(timer);
+ let correct=0, wrong=0;
+
+ for(let q in answers){
+  let right=answers[q];
+  let opts=document.querySelectorAll(`input[name="${q}"]`);
+  opts.forEach(o=>{
+    let label=o.parentElement;
+    if(o.value===right) label.classList.add("correct");
+    if(o.checked && o.value!==right){
+      label.classList.add("wrong"); wrong++;
+    }
+    if(o.checked && o.value===right) correct++;
+    o.disabled=true;
+  });
+ }
+
+ let negative=Math.floor(wrong/3);
+ let score=correct-negative;
+ let status=score>=15.5
+ ? "<span style='color:green'>PASS</span>"
+ : "<span style='color:red'>FAIL</span>";
+
+ document.getElementById("result").innerHTML=
+ `Correct: ${correct} | Wrong: ${wrong}<br>
+  Final Score: ${score}<br>Status: ${status}`;
+}
+</script>
+</body>
+</html>

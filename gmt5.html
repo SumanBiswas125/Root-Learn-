@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<title>Root Learn | Geography Mock Test</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+  font-family:Poppins, Arial, sans-serif;
+  background:#e9eef3;
+  margin:0;
+}
+.header{
+  background:linear-gradient(135deg,#003366,#0055aa);
+  color:white;
+  text-align:center;
+  padding:18px;
+}
+.nav{
+  background:white;
+  text-align:center;
+  padding:10px;
+  border-bottom:1px solid #ccc;
+}
+.nav a{
+  text-decoration:none;
+  margin:0 6px;
+  font-weight:600;
+  color:#003366;
+}
+.nav a:hover{color:#d35400}
+
+#timer{
+  text-align:center;
+  font-size:18px;
+  font-weight:bold;
+  margin:15px;
+}
+
+.content{
+  max-width:900px;
+  margin:20px auto;
+  background:white;
+  padding:25px;
+  border-radius:10px;
+  box-shadow:0 4px 15px rgba(0,0,0,.1);
+}
+
+.question{
+  background:#f9fbff;
+  border-left:5px solid #003366;
+  padding:15px;
+  border-radius:8px;
+  margin-bottom:15px;
+}
+.question p{font-weight:600}
+
+.options label{
+  display:block;
+  padding:6px 10px;
+  border-radius:5px;
+  cursor:pointer;
+}
+.options label:hover{background:#eef4ff}
+
+.correct{background:#d4f7d4}
+.wrong{background:#f9d6d6}
+
+button{
+  display:block;
+  margin:25px auto;
+  padding:12px 35px;
+  background:#003366;
+  color:white;
+  border:none;
+  border-radius:6px;
+  font-size:16px;
+  cursor:pointer;
+}
+button:hover{background:#0055aa}
+
+.result{
+  margin-top:20px;
+  padding:15px;
+  font-size:18px;
+  font-weight:bold;
+  border-radius:8px;
+  background:#eef9f0;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+<h2>Geography Mock Test</h2>
+<p>Full Marks: 25 | Cut-off: 15.50 | Negative: 3 Wrong = −1</p>
+</div>
+
+<div class="nav">
+<a href="gmt1.html">Geography Mock 1</a> |
+<a href="gmt2.html">Geography Mock 2</a> |
+<a href="gmt3.html">Geography Mock 3</a> |
+<a href="gmt4.html">Geography Mock 4</a> |
+<a href="gmt5.html">Geography Mock 5</a>
+</div>
+
+<div id="timer">Time Left: 20:00</div>
+
+<div class="content">
+<form id="testForm">
+
+<!-- Q1 -->
+<div class="question">
+<p>1. ভারতের দীর্ঘতম জাতীয় সড়ক NH 44 কটি রাজ্যের মধ্য দিয়ে অতিবাহিত হয়েছে?</p>
+<div class="options">
+<label><input type="radio" name="q1" value="A"> ৯টি</label>
+<label><input type="radio" name="q1" value="B"> ১০টি</label>
+<label><input type="radio" name="q1" value="C"> ১১টি</label>
+<label><input type="radio" name="q1" value="D"> ১২টি</label>
+</div>
+</div>
+
+<!-- Q2 -->
+<div class="question">
+<p>2. ভারতমালা প্রকল্পের (Phase-I) অধীনে মোট কত কিলোমিটার 'ইকোনমিক করিডোর' তৈরির লক্ষ্যমাত্রা রাখা হয়েছে?</p>
+<div class="options">
+<label><input type="radio" name="q2" value="A"> ২০,০০০ কিমি</label>
+<label><input type="radio" name="q2" value="B"> ২৬,০০০ কিমি</label>
+<label><input type="radio" name="q2" value="C"> ৩৪,৮০০ কিমি</label>
+<label><input type="radio" name="q2" value="D"> ১৫,৫০০ কিমি</label>
+</div>
+</div>
+
+<!-- Q3 -->
+<div class="question">
+<p>3. নতুন নামকরণ অনুযায়ী NH 2 (দিল্লি-কলকাতা) বর্তমানে কোন জাতীয় সড়কের অংশ?</p>
+<div class="options">
+<label><input type="radio" name="q3" value="A"> NH 19</label>
+<label><input type="radio" name="q3" value="B"> NH 16</label>
+<label><input type="radio" name="q3" value="C"> NH 44</label>
+<label><input type="radio" name="q3" value="D"> NH 27</label>
+</div>
+</div>
+
+<!-- Q4 -->
+<div class="question">
+<p>4. Golden Quadrilateral প্রকল্পের অধীনে কোন দুই মহানগরের মধ্যবর্তী সড়কপথের দৈর্ঘ্য সবচেয়ে বেশি?</p>
+<div class="options">
+<label><input type="radio" name="q4" value="A"> দিল্লি-মুম্বাই</label>
+<label><input type="radio" name="q4" value="B"> মুম্বাই-চেন্নাই</label>
+<label><input type="radio" name="q4" value="C"> চেন্নাই-কলকাতা</label>
+<label><input type="radio" name="q4" value="D"> কলকাতা-দিল্লি</label>
+</div>
+</div>
+
+<!-- Q5 -->
+<div class="question">
+<p>5. ভারতের কোন বন্দরে প্রথম Special Economic Zone (SEZ) স্থাপিত হয়েছিল?</p>
+<div class="options">
+<label><input type="radio" name="q5" value="A"> কান্ডালা</label>
+<label><input type="radio" name="q5" value="B"> পারাদ্বীপ</label>
+<label><input type="radio" name="q5" value="C"> বিশাখাপত্তনম</label>
+<label><input type="radio" name="q5" value="D"> কোচিন</label>
+</div>
+</div>
+
+<!-- Q6 -->
+<div class="question">
+<p>6. NH 16 (পুরাতন NH 5) ভারতের পূর্ব উপকূল বরাবর কোন কোন রাজ্যকে যুক্ত করেছে?</p>
+<div class="options">
+<label><input type="radio" name="q6" value="A"> পশ্চিমবঙ্গ, ওড়িশা, অন্ধ্রপ্রদেশ, তামিলনাড়ু</label>
+<label><input type="radio" name="q6" value="B"> ওড়িশা ও অন্ধ্রপ্রদেশ</label>
+<label><input type="radio" name="q6" value="C"> তামিলনাড়ু ও কেরালা</label>
+<label><input type="radio" name="q6" value="D"> পশ্চিমবঙ্গ ও বিহার</label>
+</div>
+</div>
+
+<!-- Q7 -->
+<div class="question">
+<p>7. ভারতের প্রথম Greenfield Expressway কোনটি?</p>
+<div class="options">
+<label><input type="radio" name="q7" value="A"> যমুনা এক্সপ্রেসওয়ে</label>
+<label><input type="radio" name="q7" value="B"> মুম্বাই-পুনে এক্সপ্রেসওয়ে</label>
+<label><input type="radio" name="q7" value="C"> আমেদাবাদ-ভাদোদরা এক্সপ্রেসওয়ে</label>
+<label><input type="radio" name="q7" value="D"> দিল্লি-মুম্বাই এক্সপ্রেসওয়ে</label>
+</div>
+</div>
+
+<!-- Q8 -->
+<div class="question">
+<p>8. উত্তর-দক্ষিণ ও পূর্ব-পশ্চিম করিডোর একে অপরকে কোথায় ছেদ করেছে?</p>
+<div class="options">
+<label><input type="radio" name="q8" value="A"> কানপুর</label>
+<label><input type="radio" name="q8" value="B"> ঝাঁসি</label>
+<label><input type="radio" name="q8" value="C"> নাগপুর</label>
+<label><input type="radio" name="q8" value="D"> জব্বলপুর</label>
+</div>
+</div>
+
+<!-- Q9 -->
+<div class="question">
+<p>9. Border Roads Organization (BRO) কত সালে স্থাপিত হয়?</p>
+<div class="options">
+<label><input type="radio" name="q9" value="A"> ১৯৫০</label>
+<label><input type="radio" name="q9" value="B"> ১৯৬০</label>
+<label><input type="radio" name="q9" value="C"> ১৯৬৫</label>
+<label><input type="radio" name="q9" value="D"> ১৯৭২</label>
+</div>
+</div>
+
+<!-- Q10 -->
+<div class="question">
+<p>10. লেহ-মানালি হাইওয়ে গড়ে কতগুলি গিরিপথ অতিক্রম করে?</p>
+<div class="options">
+<label><input type="radio" name="q10" value="A"> ৩টি</label>
+<label><input type="radio" name="q10" value="B"> ৪টি</label>
+<label><input type="radio" name="q10" value="C"> ৫টি</label>
+<label><input type="radio" name="q10" value="D"> ৬টি</label>
+</div>
+</div>
+
+<!-- Q11 -->
+<div class="question">
+<p>11. পশ্চিমবঙ্গের দীর্ঘতম জাতীয় সড়ক কোনটি?</p>
+<div class="options">
+<label><input type="radio" name="q11" value="A"> NH 12</label>
+<label><input type="radio" name="q11" value="B"> NH 19</label>
+<label><input type="radio" name="q11" value="C"> NH 16</label>
+<label><input type="radio" name="q11" value="D"> NH 27</label>
+</div>
+</div>
+
+<!-- Q12 -->
+<div class="question">
+<p>12. পশ্চিমবঙ্গের সবচেয়ে ছোট জাতীয় সড়ক কোনটি?</p>
+<div class="options">
+<label><input type="radio" name="q12" value="A"> NH 327B</label>
+<label><input type="radio" name="q12" value="B"> NH 116</label>
+<label><input type="radio" name="q12" value="C"> NH 35</label>
+<label><input type="radio" name="q12" value="D"> NH 55</label>
+</div>
+</div>
+
+<!-- Q13 -->
+<div class="question">
+<p>13. জাতীয় জলপথ-১ (NW-1) পশ্চিমবঙ্গের কোন শহর থেকে এলাহাবাদ পর্যন্ত বিস্তৃত?</p>
+<div class="options">
+<label><input type="radio" name="q13" value="A"> কলকাতা</label>
+<label><input type="radio" name="q13" value="B"> হলদিয়া</label>
+<label><input type="radio" name="q13" value="C"> ফারাক্কা</label>
+<label><input type="radio" name="q13" value="D"> ত্রিবেণী</label>
+</div>
+</div>
+
+<!-- Q14 -->
+<div class="question">
+<p>14. উত্তরবঙ্গ ও দক্ষিণবঙ্গের সংযোগকারী প্রধান সড়ক মাধ্যম কোনটি?</p>
+<div class="options">
+<label><input type="radio" name="q14" value="A"> NH 27</label>
+<label><input type="radio" name="q14" value="B"> NH 12</label>
+<label><input type="radio" name="q14" value="C"> NH 19</label>
+<label><input type="radio" name="q14" value="D"> NH 6</label>
+</div>
+</div>
+
+<!-- Q15 -->
+<div class="question">
+<p>15. পশ্চিমবঙ্গের কোন রেলওয়ে স্টেশনকে ভারতের প্রথম গ্রিন রেলওয়ে স্টেশন বলা হয়?</p>
+<div class="options">
+<label><input type="radio" name="q15" value="A"> হাওড়া</label>
+<label><input type="radio" name="q15" value="B"> শিয়ালদহ</label>
+<label><input type="radio" name="q15" value="C"> নিউ জলপাইগুড়ি</label>
+<label><input type="radio" name="q15" value="D"> আসানসোল</label>
+</div>
+</div>
+
+<!-- Q16 -->
+<div class="question">
+<p>16. এশিয়ার প্রথম Export Processing Zone (EPZ) কোথায় স্থাপিত হয়েছিল?</p>
+<div class="options">
+<label><input type="radio" name="q16" value="A"> ফালতা</label>
+<label><input type="radio" name="q16" value="B"> কান্ডালা</label>
+<label><input type="radio" name="q16" value="C"> হলদিয়া</label>
+<label><input type="radio" name="q16" value="D"> বিশাখাপত্তনম</label>
+</div>
+</div>
+
+<!-- Q17 -->
+<div class="question">
+<p>17. NH 10 (পুরাতন NH 31A) কোন দুটি অঞ্চলকে যুক্ত করেছে?</p>
+<div class="options">
+<label><input type="radio" name="q17" value="A"> শিলিগুড়ি ও গ্যাংটক</label>
+<label><input type="radio" name="q17" value="B"> সেভক ও কালিংপং</label>
+<label><input type="radio" name="q17" value="C"> মালদহ ও বালুরঘাট</label>
+<label><input type="radio" name="q17" value="D"> কলকাতা ও বনগাঁ</label>
+</div>
+</div>
+
+<!-- Q18 -->
+<div class="question">
+<p>18. পশ্চিমবঙ্গের একমাত্র Inland River Port কোনটি?</p>
+<div class="options">
+<label><input type="radio" name="q18" value="A"> হলদিয়া</label>
+<label><input type="radio" name="q18" value="B"> কলকাতা</label>
+<label><input type="radio" name="q18" value="C"> কুলপি</label>
+<label><input type="radio" name="q18" value="D"> সাগরদ্বীপ</label>
+</div>
+</div>
+
+<!-- Q19 -->
+<div class="question">
+<p>19. Vidyasagar Setu কোন ধরনের ব্রিজ?</p>
+<div class="options">
+<label><input type="radio" name="q19" value="A"> Cantilever</label>
+<label><input type="radio" name="q19" value="B"> Cable-stayed</label>
+<label><input type="radio" name="q19" value="C"> Arch</label>
+<label><input type="radio" name="q19" value="D"> Suspension</label>
+</div>
+</div>
+
+<!-- Q20 -->
+<div class="question">
+<p>20. হলদিয়া বন্দরটি কোন দুটি নদীর সংযোগস্থলে অবস্থিত?</p>
+<div class="options">
+<label><input type="radio" name="q20" value="A"> গঙ্গা ও দামোদর</label>
+<label><input type="radio" name="q20" value="B"> হুগলি ও হলদি</label>
+<label><input type="radio" name="q20" value="C"> রূপনারায়ণ ও হুগলি</label>
+<label><input type="radio" name="q20" value="D"> হলদি ও কাসাই</label>
+</div>
+</div>
+
+<!-- Q21 -->
+<div class="question">
+<p>21. ভারতের ব্যস্ততম রেলওয়ে জংশন কোনটি?</p>
+<div class="options">
+<label><input type="radio" name="q21" value="A"> হাওড়া</label>
+<label><input type="radio" name="q21" value="B"> শিয়ালদহ</label>
+<label><input type="radio" name="q21" value="C"> মুম্বাই সেন্ট্রাল</label>
+<label><input type="radio" name="q21" value="D"> কানপুর</label>
+</div>
+</div>
+
+<!-- Q22 -->
+<div class="question">
+<p>22. পশ্চিমবঙ্গের Road Density ভারতের গড়ের তুলনায়—</p>
+<div class="options">
+<label><input type="radio" name="q22" value="A"> কম</label>
+<label><input type="radio" name="q22" value="B"> বেশি</label>
+<label><input type="radio" name="q22" value="C"> সমান</label>
+<label><input type="radio" name="q22" value="D"> অর্ধেক</label>
+</div>
+</div>
+
+<!-- Q23 -->
+<div class="question">
+<p>23. ভারতের প্রথম মেট্রোরেল কলকাতায় কত সালে চালু হয়?</p>
+<div class="options">
+<label><input type="radio" name="q23" value="A"> ১৯৮০</label>
+<label><input type="radio" name="q23" value="B"> ১৯৮৪</label>
+<label><input type="radio" name="q23" value="C"> ১৯৯০</label>
+<label><input type="radio" name="q23" value="D"> ১৯৭৫</label>
+</div>
+</div>
+
+<!-- Q24 -->
+<div class="question">
+<p>24. NH 116 কোন দুটি শিল্পাঞ্চলকে যুক্ত করেছে?</p>
+<div class="options">
+<label><input type="radio" name="q24" value="A"> কোলাঘাট ও হলদিয়া</label>
+<label><input type="radio" name="q24" value="B"> ডানকুনি ও খড়গপুর</label>
+<label><input type="radio" name="q24" value="C"> বারাসাত ও বনগাঁ</label>
+<label><input type="radio" name="q24" value="D"> মেচেদা ও দিঘা</label>
+</div>
+</div>
+
+<!-- Q25 -->
+<div class="question">
+<p>25. পশ্চিমবঙ্গের মালদহ জেলা কোন জাতীয় সড়কের ওপর অবস্থিত?</p>
+<div class="options">
+<label><input type="radio" name="q25" value="A"> NH 12</label>
+<label><input type="radio" name="q25" value="B"> NH 27</label>
+<label><input type="radio" name="q25" value="C"> NH 16</label>
+<label><input type="radio" name="q25" value="D"> NH 19</label>
+</div>
+</div>
+
+    
+
+<button type="button" onclick="submitTest()">Submit Test</button>
+</form>
+
+<div id="result" class="result"></div>
+</div>
+
+<script>
+let time=20*60;
+let timer=setInterval(()=>{
+ let m=Math.floor(time/60);
+ let s=time%60; s=s<10?"0"+s:s;
+ document.getElementById("timer").innerHTML="Time Left: "+m+":"+s;
+ time--;
+ if(time<0){clearInterval(timer);submitTest();}
+},1000);
+const answers={
+q1: "C",
+  q2: "B",
+  q3: "A",
+  q4: "C",
+  q5: "A",
+  q6: "A",
+  q7: "B",
+  q8: "B",
+  q9: "B",
+  q10: "C",
+  q11: "A",
+  q12: "A",
+  q13: "B",
+  q14: "B",
+  q15: "A",
+  q16: "B",
+  q17: "A",
+  q18: "B",
+  q19: "B",
+  q20: "B",
+  q21: "A",
+  q22: "B",
+  q23: "B",
+  q24: "A",
+  q25: "A"
+};
+
+function submitTest(){
+ clearInterval(timer);
+ let correct=0, wrong=0;
+
+ for(let q in answers){
+  let right=answers[q];
+  let opts=document.querySelectorAll(`input[name="${q}"]`);
+  opts.forEach(o=>{
+    let label=o.parentElement;
+    if(o.value===right) label.classList.add("correct");
+    if(o.checked && o.value!==right){
+      label.classList.add("wrong"); wrong++;
+    }
+    if(o.checked && o.value===right) correct++;
+    o.disabled=true;
+  });
+ }
+
+ let negative=Math.floor(wrong/3);
+ let score=correct-negative;
+ let status=score>=15.5
+ ? "<span style='color:green'>PASS</span>"
+ : "<span style='color:red'>FAIL</span>";
+
+ document.getElementById("result").innerHTML=
+ `Correct: ${correct} | Wrong: ${wrong}<br>
+  Final Score: ${score}<br>Status: ${status}`;
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<title>Root Learn | History Mock Test</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+  font-family:Poppins, Arial, sans-serif;
+  background:#e9eef3;
+  margin:0;
+}
+.header{
+  background:linear-gradient(135deg,#003366,#0055aa);
+  color:white;
+  text-align:center;
+  padding:18px;
+}
+.nav{
+  background:white;
+  text-align:center;
+  padding:10px;
+  border-bottom:1px solid #ccc;
+}
+.nav a{
+  text-decoration:none;
+  margin:0 6px;
+  font-weight:600;
+  color:#003366;
+}
+.nav a:hover{color:#d35400}
+
+#timer{
+  text-align:center;
+  font-size:18px;
+  font-weight:bold;
+  margin:15px;
+}
+
+.content{
+  max-width:900px;
+  margin:20px auto;
+  background:white;
+  padding:25px;
+  border-radius:10px;
+  box-shadow:0 4px 15px rgba(0,0,0,.1);
+}
+
+.question{
+  background:#f9fbff;
+  border-left:5px solid #003366;
+  padding:15px;
+  border-radius:8px;
+  margin-bottom:15px;
+}
+.question p{font-weight:600}
+
+.options label{
+  display:block;
+  padding:6px 10px;
+  border-radius:5px;
+  cursor:pointer;
+}
+.options label:hover{background:#eef4ff}
+
+.correct{background:#d4f7d4}
+.wrong{background:#f9d6d6}
+
+button{
+  display:block;
+  margin:25px auto;
+  padding:12px 35px;
+  background:#003366;
+  color:white;
+  border:none;
+  border-radius:6px;
+  font-size:16px;
+  cursor:pointer;
+}
+button:hover{background:#0055aa}
+
+.result{
+  margin-top:20px;
+  padding:15px;
+  font-size:18px;
+  font-weight:bold;
+  border-radius:8px;
+  background:#eef9f0;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+<h2>History Mock Test</h2>
+<p>Full Marks: 25 | Cut-off: 15.50 | Negative: 3 Wrong = −1</p>
+</div>
+
+<div class="nav">
+  <a href="Gk.html">GK mock test 1</a> |
+  <a href="Gk2.html">GK mock test 2</a> |
+  <a href="GK3.html">GK mock test 3</a> |
+  <a href="GK4.html">GK mock test 4</a> |
+  <a href="Gk5.html">Gk mock test 5</a> |
+</div>
+
+<div id="timer">Time Left: 20:00</div>
+
+<div class="content">
+<form id="testForm">
+
+<!-- Q1 -->
+<div class="question">
+<p>1. সৌরজগতের আবিষ্কর্তা হলেন-</p>
+<label><input type="radio" name="q1" value="A"> কেপলার</label>
+<label><input type="radio" name="q1" value="B"> কোপারনিকাস</label>
+<label><input type="radio" name="q1" value="C"> গ্যালিলিও</label>
+<label><input type="radio" name="q1" value="D"> এরাটোস্থেনিস</label>
+</div>
+
+<!-- Q2 -->
+<div class="question">
+<p>2. 'Lady with the Lamp' হিসেবে পরিচিত-</p>
+<label><input type="radio" name="q2" value="A"> আয়রন অব আর্ক</label>
+<label><input type="radio" name="q2" value="B"> সরোজিনী নাইডু</label>
+<label><input type="radio" name="q2" value="C"> ইন্দিরা গান্ধি</label>
+<label><input type="radio" name="q2" value="D"> ফ্লোরেন্স নাইটিঙ্গেল</label>
+</div>
+
+<!-- Q3 -->
+<div class="question">
+<p>3. আলোর গতিবেগ পরিমাপ করেছিলেন-</p>
+<label><input type="radio" name="q3" value="A"> রোমার</label>
+<label><input type="radio" name="q3" value="B"> গ্যালিলিও</label>
+<label><input type="radio" name="q3" value="C"> নিউটন</label>
+<label><input type="radio" name="q3" value="D"> আইনস্টাইন</label>
+</div>
+
+<!-- Q4 -->
+<div class="question">
+<p>4. "Arise, Awake and Stop not till the goal is reached" উক্তিটি কার?</p>
+<label><input type="radio" name="q4" value="A"> রবীন্দ্রনাথ ঠাকুর</label>
+<label><input type="radio" name="q4" value="B"> দয়ানন্দ সরস্বতী</label>
+<label><input type="radio" name="q4" value="C"> স্বামী বিবেকানন্দ</label>
+<label><input type="radio" name="q4" value="D"> অরবিন্দ ঘোষ</label>
+</div>
+
+<!-- Q5 -->
+<div class="question">
+<p>5. পেরুর রাজধানী হল-</p>
+<label><input type="radio" name="q5" value="A"> ব্রাসিলিয়া</label>
+<label><input type="radio" name="q5" value="B"> মন্টেভিডিয়ো</label>
+<label><input type="radio" name="q5" value="C"> লিমা</label>
+<label><input type="radio" name="q5" value="D"> আসুনসিয়ন</label>
+</div>
+
+<!-- Q6 -->
+<div class="question">
+<p>6. দক্ষিণ আফ্রিকার মুদ্রার নাম হল-</p>
+<label><input type="radio" name="q6" value="A"> পাউন্ড</label>
+<label><input type="radio" name="q6" value="B"> ডলার</label>
+<label><input type="radio" name="q6" value="C"> র‍্যান্ড</label>
+<label><input type="radio" name="q6" value="D"> রুপি</label>
+</div>
+
+<!-- Q7 -->
+<div class="question">
+<p>7. পৃথিবীর কোন্ দেশ 'Low Country' নামে পরিচিত?</p>
+<label><input type="radio" name="q7" value="A"> নেপাল</label>
+<label><input type="radio" name="q7" value="B"> হল্যান্ড</label>
+<label><input type="radio" name="q7" value="C"> ভুটান</label>
+<label><input type="radio" name="q7" value="D"> থাইল্যান্ড</label>
+</div>
+
+<!-- Q8 -->
+<div class="question">
+<p>8. বিশ্বের বৃহত্তম মরুভূমি হল-</p>
+<label><input type="radio" name="q8" value="A"> সাহারা</label>
+<label><input type="radio" name="q8" value="B"> থর</label>
+<label><input type="radio" name="q8" value="C"> কালাহারি</label>
+<label><input type="radio" name="q8" value="D"> গোবি</label>
+</div>
+
+<!-- Q9 -->
+<div class="question">
+<p>9. কে সর্বপ্রথম মহাকাশে গিয়েছিলেন?</p>
+<label><input type="radio" name="q9" value="A"> নীল আর্মস্ট্রং</label>
+<label><input type="radio" name="q9" value="B"> রাকেশ শর্মা</label>
+<label><input type="radio" name="q9" value="C"> ইউরি গ্যাগারিন</label>
+<label><input type="radio" name="q9" value="D"> এডউইন অলড্রিন</label>
+</div>
+
+<!-- Q10 -->
+<div class="question">
+<p>10. ভারতের প্রথম কৃত্রিম উপগ্রহ কোনটি?</p>
+<label><input type="radio" name="q10" value="A"> ইনস্যাট</label>
+<label><input type="radio" name="q10" value="B"> আর্যভট্ট</label>
+<label><input type="radio" name="q10" value="C"> ভাস্কর</label>
+<label><input type="radio" name="q10" value="D"> রোহিণী</label>
+</div>
+
+<!-- Q11 -->
+<div class="question">
+<p>11. জাপানের মুদ্রার নাম কী?</p>
+<label><input type="radio" name="q11" value="A"> ইউয়ান</label>
+<label><input type="radio" name="q11" value="B"> ইয়েন</label>
+<label><input type="radio" name="q11" value="C"> ডলার</label>
+<label><input type="radio" name="q11" value="D"> রিয়াল</label>
+</div>
+
+<!-- Q12 -->
+<div class="question">
+<p>12. বিশ্বের দীর্ঘতম নদী কোনটি?</p>
+<label><input type="radio" name="q12" value="A"> আমাজন</label>
+<label><input type="radio" name="q12" value="B"> নীল</label>
+<label><input type="radio" name="q12" value="C"> মিসিসিপি</label>
+<label><input type="radio" name="q12" value="D"> ইয়াংসি</label>
+</div>
+
+<!-- Q13 -->
+<div class="question">
+<p>13. ভারতের জাতীয় পাখি কোনটি?</p>
+<label><input type="radio" name="q13" value="A"> ময়ূর</label>
+<label><input type="radio" name="q13" value="B"> তোতা</label>
+<label><input type="radio" name="q13" value="C"> কাক</label>
+<label><input type="radio" name="q13" value="D"> ঈগল</label>
+</div>
+
+<!-- Q14 -->
+<div class="question">
+<p>14. নোবেল শান্তি পুরস্কার কোন দেশে দেওয়া হয়?</p>
+<label><input type="radio" name="q14" value="A"> সুইডেন</label>
+<label><input type="radio" name="q14" value="B"> নরওয়ে</label>
+<label><input type="radio" name="q14" value="C"> ফ্রান্স</label>
+<label><input type="radio" name="q14" value="D"> জার্মানি</label>
+</div>
+
+<!-- Q15 -->
+<div class="question">
+<p>15. ভারতের প্রথম মহিলা আইএএস অফিসার কে?</p>
+<label><input type="radio" name="q15" value="A"> কিরণ বেদি</label>
+<label><input type="radio" name="q15" value="B"> আন্না রাজম মালহোত্রা</label>
+<label><input type="radio" name="q15" value="C"> ইন্দিরা গান্ধি</label>
+<label><input type="radio" name="q15" value="D"> প্রতিভা পাটিল</label>
+</div>
+
+<!-- Q16 -->
+<div class="question">
+<p>16. পৃথিবীর বৃহত্তম মহাসাগর কোনটি?</p>
+<label><input type="radio" name="q16" value="A"> ভারত মহাসাগর</label>
+<label><input type="radio" name="q16" value="B"> আটলান্টিক</label>
+<label><input type="radio" name="q16" value="C"> প্রশান্ত মহাসাগর</label>
+<label><input type="radio" name="q16" value="D"> আর্কটিক</label>
+</div>
+
+<!-- Q17 -->
+<div class="question">
+<p>17. ভারতের রাজধানী কী?</p>
+<label><input type="radio" name="q17" value="A"> কলকাতা</label>
+<label><input type="radio" name="q17" value="B"> মুম্বাই</label>
+<label><input type="radio" name="q17" value="C"> চেন্নাই</label>
+<label><input type="radio" name="q17" value="D"> নতুন দিল্লি</label>
+</div>
+
+<!-- Q18 -->
+<div class="question">
+<p>18. কম্পিউটারের জনক কাকে বলা হয়?</p>
+<label><input type="radio" name="q18" value="A"> চার্লস ব্যাবেজ</label>
+<label><input type="radio" name="q18" value="B"> নিউটন</label>
+<label><input type="radio" name="q18" value="C"> আইনস্টাইন</label>
+<label><input type="radio" name="q18" value="D"> গ্যালিলিও</label>
+</div>
+
+<!-- Q19 -->
+<div class="question">
+<p>19. ভারতের জাতীয় ফুল কোনটি?</p>
+<label><input type="radio" name="q19" value="A"> গোলাপ</label>
+<label><input type="radio" name="q19" value="B"> পদ্ম</label>
+<label><input type="radio" name="q19" value="C"> সূর্যমুখী</label>
+<label><input type="radio" name="q19" value="D"> জবা</label>
+</div>
+
+<!-- Q20 -->
+<div class="question">
+<p>20. WHO-এর সদর দপ্তর কোথায়?</p>
+<label><input type="radio" name="q20" value="A"> নিউইয়র্ক</label>
+<label><input type="radio" name="q20" value="B"> প্যারিস</label>
+<label><input type="radio" name="q20" value="C"> জেনেভা</label>
+<label><input type="radio" name="q20" value="D"> লন্ডন</label>
+</div>
+
+<!-- Q21 -->
+<div class="question">
+<p>21. ভারতের জাতীয় খেলা কী?</p>
+<label><input type="radio" name="q21" value="A"> ক্রিকেট</label>
+<label><input type="radio" name="q21" value="B"> হকি</label>
+<label><input type="radio" name="q21" value="C"> ফুটবল</label>
+<label><input type="radio" name="q21" value="D"> কাবাডি</label>
+</div>
+
+<!-- Q22 -->
+<div class="question">
+<p>22. সূর্যের আলো পৃথিবীতে পৌঁছাতে কত সময় লাগে?</p>
+<label><input type="radio" name="q22" value="A"> 4 মিনিট</label>
+<label><input type="radio" name="q22" value="B"> 8 মিনিট</label>
+<label><input type="radio" name="q22" value="C"> 12 মিনিট</label>
+<label><input type="radio" name="q22" value="D"> 16 মিনিট</label>
+</div>
+
+<!-- Q23 -->
+<div class="question">
+<p>23. ভারতের জাতীয় প্রাণী কোনটি?</p>
+<label><input type="radio" name="q23" value="A"> সিংহ</label>
+<label><input type="radio" name="q23" value="B"> বাঘ</label>
+<label><input type="radio" name="q23" value="C"> হাতি</label>
+<label><input type="radio" name="q23" value="D"> চিতা</label>
+</div>
+
+<!-- Q24 -->
+<div class="question">
+<p>24. পৃথিবীর সবচেয়ে উঁচু পর্বত কোনটি?</p>
+<label><input type="radio" name="q24" value="A"> কাঞ্চনজঙ্ঘা</label>
+<label><input type="radio" name="q24" value="B"> মাউন্ট এভারেস্ট</label>
+<label><input type="radio" name="q24" value="C"> কে-টু</label>
+<label><input type="radio" name="q24" value="D"> ধৌলাগিরি</label>
+</div>
+
+<!-- Q25 -->
+<div class="question">
+<p>25. ভারতের জাতীয় সংগীত কে রচনা করেন?</p>
+<label><input type="radio" name="q25" value="A"> বঙ্কিমচন্দ্র চট্টোপাধ্যায়</label>
+<label><input type="radio" name="q25" value="B"> রবীন্দ্রনাথ ঠাকুর</label>
+<label><input type="radio" name="q25" value="C"> কাজী নজরুল ইসলাম</label>
+<label><input type="radio" name="q25" value="D"> শরৎচন্দ্র</label>
+</div>
+</div>
+
+<button type="button" onclick="submitTest()">Submit Test</button>
+</form>
+
+<div id="result" class="result"></div>
+</div>
+
+<script>
+/* TIMER */
+let time=20*60;
+let timer=setInterval(()=>{
+ let m=Math.floor(time/60);
+ let s=time%60; s=s<10?"0"+s:s;
+ document.getElementById("timer").innerHTML="Time Left: "+m+":"+s;
+ time--;
+ if(time<0){clearInterval(timer);submitTest();}
+},1000);
+
+/* ANSWERS */
+const answers={
+q1:"B", q2:"D", q3:"A", q4:"C", q5:"C",
+    q6:"B", q7:"D", q8:"A", q9:"C", q10:"B",
+    q11:"D", q12:"A", q13:"C", q14:"B", q15:"D",
+    q16:"A", q17:"C", q18:"B", q19:"D", q20:"C",
+    q21:"A", q22:"B", q23:"C", q24:"D", q25:"B"
+};
+
+function submitTest(){
+ clearInterval(timer);
+ let correct=0, wrong=0;
+
+ for(let q in answers){
+  let right=answers[q];
+  let opts=document.querySelectorAll(`input[name="${q}"]`);
+  opts.forEach(o=>{
+    let label=o.parentElement;
+    if(o.value===right) label.classList.add("correct");
+    if(o.checked && o.value!==right){
+      label.classList.add("wrong"); wrong++;
+    }
+    if(o.checked && o.value===right) correct++;
+    o.disabled=true;
+  });
+ }
+
+ let negative=Math.floor(wrong/3);
+ let score=correct-negative;
+ let status=score>=15.5
+ ? "<span style='color:green'>PASS</span>"
+ : "<span style='color:red'>FAIL</span>";
+
+ document.getElementById("result").innerHTML=
+ `Correct: ${correct} | Wrong: ${wrong}<br>
+  Final Score: ${score}<br>Status: ${status}`;
+}
+</script>
+</body>
+</html>

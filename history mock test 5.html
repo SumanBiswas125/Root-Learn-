@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<title>Root Learn | History Mock Test</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+  font-family:Poppins, Arial, sans-serif;
+  background:#e9eef3;
+  margin:0;
+}
+.header{
+  background:linear-gradient(135deg,#003366,#0055aa);
+  color:white;
+  text-align:center;
+  padding:18px;
+}
+.nav{
+  background:white;
+  text-align:center;
+  padding:10px;
+  border-bottom:1px solid #ccc;
+}
+.nav a{
+  text-decoration:none;
+  margin:0 6px;
+  font-weight:600;
+  color:#003366;
+}
+.nav a:hover{color:#d35400}
+
+#timer{
+  text-align:center;
+  font-size:18px;
+  font-weight:bold;
+  margin:15px;
+}
+
+.content{
+  max-width:900px;
+  margin:20px auto;
+  background:white;
+  padding:25px;
+  border-radius:10px;
+  box-shadow:0 4px 15px rgba(0,0,0,.1);
+}
+
+.question{
+  background:#f9fbff;
+  border-left:5px solid #003366;
+  padding:15px;
+  border-radius:8px;
+  margin-bottom:15px;
+}
+.question p{font-weight:600}
+
+.options label{
+  display:block;
+  padding:6px 10px;
+  border-radius:5px;
+  cursor:pointer;
+}
+.options label:hover{background:#eef4ff}
+
+.correct{background:#d4f7d4}
+.wrong{background:#f9d6d6}
+
+button{
+  display:block;
+  margin:25px auto;
+  padding:12px 35px;
+  background:#003366;
+  color:white;
+  border:none;
+  border-radius:6px;
+  font-size:16px;
+  cursor:pointer;
+}
+button:hover{background:#0055aa}
+
+.result{
+  margin-top:20px;
+  padding:15px;
+  font-size:18px;
+  font-weight:bold;
+  border-radius:8px;
+  background:#eef9f0;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+<h2>History Mock Test 3</h2>
+<p>Full Marks: 25 | Cut-off: 15.50 | Negative: 3 Wrong = −1</p>
+</div>
+
+<div class="nav">
+<a href="history mock test 1.html">History Mock 1</a> | <a href="history mock test 2.html">History Mock 2</a> | <a href="history mock test 3.html">History Mock 3</a> | <a href="history mock test 4.html">History Mock 4</a> | <a href="history mock test 5.html">History Mock 5</a>
+</div>
+
+<div id="timer">Time Left: 20:00</div>
+
+<div class="content">
+<form id="testForm">
+
+
+<div class="question">
+<p>1. কাকে ‘The Saviour of Punjab’ বলা হয়?</p>
+<label><input type="radio" name="q1" value="A">লর্ড ডালহৌসি</label>
+<label><input type="radio" name="q1" value="B">লর্ড মেয়ো</label>
+<label><input type="radio" name="q1" value="C">স্যার জন লরেন্স</label>
+<label><input type="radio" name="q1" value="D">লর্ড বেন্টিক</label>
+</div>
+
+<div class="question"><p>2. কোনটি লর্ড লিটনের সাথে যুক্ত নয়?</p>
+<label><input type="radio" name="q2" value="A">দুর্ভিক্ষ কমিশন</label>
+<label><input type="radio" name="q2" value="B">Owen Meredith নামে কবিতা</label>
+<label><input type="radio" name="q2" value="C">দিল্লি দরবার</label>
+<label><input type="radio" name="q2" value="D">Indian Meteorological Dept</label>
+</div>
+
+<div class="question"><p>3. দীন-ই-ইলাহিতে দীক্ষা দেওয়া হত কোন দিনে?</p>
+<label><input type="radio" name="q3" value="A">রবিবার</label>
+<label><input type="radio" name="q3" value="B">শুক্রবার</label>
+<label><input type="radio" name="q3" value="C">মঙ্গলবার</label>
+<label><input type="radio" name="q3" value="D">শনিবার</label>
+</div>
+
+<div class="question"><p>4. জাহাঙ্গির সম্পর্কে কোনটি সঠিক নয়?</p>
+<label><input type="radio" name="q4" value="A">গাঁজা-মদ নিষিদ্ধ</label>
+<label><input type="radio" name="q4" value="B">রবি ও বৃহস্পতিতে পশুহত্যা নিষেধ</label>
+<label><input type="radio" name="q4" value="C">১২ দস্তুর-উল-আমল</label>
+<label><input type="radio" name="q4" value="D">বুন্দেলা বিদ্রোহ</label>
+</div>
+
+<div class="question"><p>5. ডিরোজিওর কবিতা নয় কোনটি?</p>
+<label><input type="radio" name="q5" value="A">Fakir of Jungheera</label>
+<label><input type="radio" name="q5" value="B">The Harp of India</label>
+<label><input type="radio" name="q5" value="C">To India My Native Land</label>
+<label><input type="radio" name="q5" value="D">Mother India</label>
+</div>
+
+<div class="question"><p>6. রামমোহন রায়কে ‘Pigmy’ কে বলেছিলেন?</p>
+<label><input type="radio" name="q6" value="A">দিলীপ বিশ্বাস</label>
+<label><input type="radio" name="q6" value="B">মহাত্মা গান্ধী</label>
+<label><input type="radio" name="q6" value="C">রবীন্দ্রনাথ ঠাকুর</label>
+<label><input type="radio" name="q6" value="D">কিশোরীচাঁদ মিত্র</label>
+</div>
+
+<div class="question"><p>7. অমরাবতী শিল্পের কেন্দ্র ছিল না-</p>
+<label><input type="radio" name="q7" value="A">নাগার্জুনকোন্ডা</label>
+<label><input type="radio" name="q7" value="B">জয়াগেতা</label>
+<label><input type="radio" name="q7" value="C">মথুরা</label>
+<label><input type="radio" name="q7" value="D">বালোব</label>
+</div>
+
+<div class="question"><p>8. রডা অস্ত্রলুঠের পর দণ্ডপ্রাপ্ত প্রথম মহিলা?</p>
+<label><input type="radio" name="q8" value="A">প্রীতিলতা</label>
+<label><input type="radio" name="q8" value="B">ননীবালা দেবী</label>
+<label><input type="radio" name="q8" value="C">মুকুরিবালা</label>
+<label><input type="radio" name="q8" value="D">ভগিনী নিবেদিতা</label>
+</div>
+
+<div class="question"><p>9. কনকলতা বড়ুয়া কোথাকার?</p>
+<label><input type="radio" name="q9" value="A">আসাম</label>
+<label><input type="radio" name="q9" value="B">পাঞ্জাব</label>
+<label><input type="radio" name="q9" value="C">মহারাষ্ট্র</label>
+</div>
+
+<div class="question"><p>10. ১৯০৪ খ্রি. বীরানী ব্রত শুরু করেন?</p>
+<label><input type="radio" name="q10" value="A">আশালতা সেন</label>
+<label><input type="radio" name="q10" value="B">অ্যানি বেসান্ত</label>
+<label><input type="radio" name="q10" value="C">সরলাদেবী চৌধুরানী</label>
+<label><input type="radio" name="q10" value="D">স্বর্ণকুমারী দেবী</label>
+</div>
+
+<div class="question"><p>11. তালচের চাবি আন্দোলন গঠিত হয়?</p>
+<label><input type="radio" name="q11" value="A">স্বদেশি</label>
+<label><input type="radio" name="q11" value="B">আইন অমান্য</label>
+<label><input type="radio" name="q11" value="C">অসহযোগ</label>
+<label><input type="radio" name="q11" value="D">ভারত ছাড়ো</label>
+</div>
+
+<div class="question"><p>12. মেদিনীপুরের জেলাশাসক পেডিকে হত্যা করেন?</p>
+<label><input type="radio" name="q12" value="A">বিমল ও জ্যোতিজীবন</label>
+<label><input type="radio" name="q12" value="B">শান্তি ঘোষ ও সুনীতি চৌধুরী</label>
+<label><input type="radio" name="q12" value="C">বীণা দাস</label>
+<label><input type="radio" name="q12" value="D">করুণা দত্ত</label>
+</div>
+
+<div class="question"><p>13. ত্রিপুরি কংগ্রেসে সুভাষ বসু কী বলেন?</p>
+<label><input type="radio" name="q13" value="A">ষড়যন্ত্র হয়েছে</label>
+<label><input type="radio" name="q13" value="B">ভারতের শ্রেষ্ঠ মানুষের আস্থা পাইনি</label>
+<label><input type="radio" name="q13" value="C">নেহরুর অনুরোধ</label>
+<label><input type="radio" name="q13" value="D">গান্ধীর নীতির বিরোধ</label>
+</div>
+
+<div class="question"><p>14. ড্যাশ জেনারেল ডিরেক্টরি নিযুক্ত হন কে?</p>
+<label><input type="radio" name="q14" value="A">ওয়ারেন হেস্টিংস</label>
+<label><input type="radio" name="q14" value="B">কর্ণওয়ালিস</label>
+<label><input type="radio" name="q14" value="C">বেন্টিঙ্ক</label>
+<label><input type="radio" name="q14" value="D">ডালহৌসি</label>
+</div>
+
+<div class="question"><p>15. পুরানো কলকাতা গঙ্গাপার্না বাকেলা ছিল?</p>
+<label><input type="radio" name="q15" value="A">বিষ্ণুপুর</label>
+<label><input type="radio" name="q15" value="B">বর্ধমান</label>
+<label><input type="radio" name="q15" value="C">চুনার</label>
+<label><input type="radio" name="q15" value="D">মুর্শিদাবাদ</label>
+</div>
+
+<div class="question"><p>16. ১৮৫৭ বিদ্রোহে কোন ব্রিটিশ অফিসার নিহত?</p>
+<label><input type="radio" name="q16" value="A">(i),(ii)</label>
+<label><input type="radio" name="q16" value="B">(iii),(iv)</label>
+<label><input type="radio" name="q16" value="C">(i)-(iv)</label>
+<label><input type="radio" name="q16" value="D">(ii),(iv)</label>
+</div>
+
+<div class="question"><p>17. কোনটি রাজনৈতিক দল নয়?</p>
+<label><input type="radio" name="q17" value="A">CPI</label>
+<label><input type="radio" name="q17" value="B">TMC</label>
+<label><input type="radio" name="q17" value="C">BJP</label>
+<label><input type="radio" name="q17" value="D">POCSO</label>
+</div>
+
+<div class="question"><p>18. আত্মীয় সভা কোন সমাজের?</p>
+<label><input type="radio" name="q18" value="A">তত্ত্ববোধিনী</label>
+<label><input type="radio" name="q18" value="B">ব্রাহ্ম সমাজ</label>
+<label><input type="radio" name="q18" value="C">সাধারণ ব্রাহ্ম</label>
+<label><input type="radio" name="q18" value="D">আদি ব্রাহ্ম</label>
+</div>
+
+<div class="question"><p>19. সূর্যের পৃষ্ঠের তাপমাত্রা?</p>
+<label><input type="radio" name="q19" value="A">5000°</label>
+<label><input type="radio" name="q19" value="B">6000°</label>
+<label><input type="radio" name="q19" value="C">7000°</label>
+<label><input type="radio" name="q19" value="D">8000°</label>
+</div>
+
+<!-- Q20 -->
+<div class="question"><p>20. উপজাতি মানুষদের বোঝাতে প্রথম কে ‘আদিবাসী’ শব্দটি ব্যবহার করেন?</p>
+<label><input type="radio" name="q20" value="A">ঠাকার বাপ্পা</label>
+<label><input type="radio" name="q20" value="B">জ্যোতিবা ফুলে</label>
+<label><input type="radio" name="q20" value="C">গান্ধিজি</label>
+<label><input type="radio" name="q20" value="D">নারায়ণ গুরু</label>
+</div>
+
+<!-- Q21 -->
+<div class="question"><p>21. মধ্যযুগে ভারতের ইতিহাসে ‘বানজারা’ সাধারণত ছিলেন-</p>
+<label><input type="radio" name="q21" value="A">কৃষির সঙ্গে যুক্ত</label>
+<label><input type="radio" name="q21" value="B">যোদ্ধা</label>
+<label><input type="radio" name="q21" value="C">বাণিজ্যের সাথে যুক্ত</label>
+<label><input type="radio" name="q21" value="D">জেলে</label>
+</div>
+
+<!-- Q22 -->
+<div class="question"><p>22. ভক্ত তুকারাম কোন্ মুঘল বাদশাহের সমসাময়িক ছিলেন?</p>
+<label><input type="radio" name="q22" value="A">হুমায়ুন</label>
+<label><input type="radio" name="q22" value="B">আকবর</label>
+<label><input type="radio" name="q22" value="C">বাবর</label>
+<label><input type="radio" name="q22" value="D">জাহাঙ্গির</label>
+</div>
+
+<!-- Q23 -->
+<div class="question"><p>23. রাজা উদিয়ার মহীশূর রাজ্য প্রতিষ্ঠার সময় বিজয়নগর সাম্রাজ্যের শাসক ছিলেন-</p>
+<label><input type="radio" name="q23" value="A">দ্বিতীয় বেঙ্কট</label>
+<label><input type="radio" name="q23" value="B">কুরদেব রায়</label>
+<label><input type="radio" name="q23" value="C">সদাশিব</label>
+<label><input type="radio" name="q23" value="D">প্রতাপরুদ্র দেব</label>
+</div>
+
+<!-- Q24 -->
+<div class="question"><p>24. কোন্ শিখগুরু বান্দা বাহাদুরকে সামরিক প্রধান নিযুক্ত করেন?</p>
+<label><input type="radio" name="q24" value="A">গুরু তেগবাহাদুর</label>
+<label><input type="radio" name="q24" value="B">গুরু অর্জুন দেব</label>
+<label><input type="radio" name="q24" value="C">গুরু গোবিন্দ সিংহ</label>
+<label><input type="radio" name="q24" value="D">জৈনউল আবেদিন</label>
+</div>
+
+<!-- Q25 -->
+<div class="question">
+<p>25. নিম্নলিখিত কোনটি সঠিক জোড়?</p>
+
+<label><input type="radio" name="q25" value="A">
+দেওয়ান-ই-সিজদা — বলবন</label><br>
+
+<label><input type="radio" name="q25" value="B">
+দেওয়ান-ই-কোহি — আলাউদ্দিন খলজি</label><br>
+
+<label><input type="radio" name="q25" value="C">
+দেওয়ান-ই-বন্দেগানি — ফিরোজ শাহ তুঘলক</label><br>
+
+<label><input type="radio" name="q25" value="D">
+দেওয়ান-ই-খয়রাত — মহম্মদ বিন তুঘলক</label>
+</div>
+</div>
+
+
+
+
+<button type="button" onclick="submitTest()">Submit Test</button>
+</form>
+
+<div id="result" class="result"></div>
+</div>
+
+<script>
+/* TIMER */
+let time=20*60;
+let timer=setInterval(()=>{
+ let m=Math.floor(time/60);
+ let s=time%60; s=s<10?"0"+s:s;
+ document.getElementById("timer").innerHTML="Time Left: "+m+":"+s;
+ time--;
+ if(time<0){clearInterval(timer);submitTest();}
+},1000);
+
+/* ANSWERS */
+const answers={
+q1:"C",q2:"D",q3:"A",q4:"A",q5:"D",
+q6:"C",q7:"C",q8:"B",q9:"A",q10:"C",
+q11:"D",q12:"B",q13:"B",q14:"B",q15:"D",
+q16:"A",q17:"D",q18:"B",q19:"B",
+q20:"B",q21:"C",q22:"D",q23:"A",q24:"C",
+q25:"C"
+};
+
+function submitTest(){
+ clearInterval(timer);
+ let correct=0, wrong=0;
+
+ for(let q in answers){
+  let right=answers[q];
+  let opts=document.querySelectorAll(`input[name="${q}"]`);
+  opts.forEach(o=>{
+    let label=o.parentElement;
+    if(o.value===right) label.classList.add("correct");
+    if(o.checked && o.value!==right){
+      label.classList.add("wrong"); wrong++;
+    }
+    if(o.checked && o.value===right) correct++;
+    o.disabled=true;
+  });
+ }
+
+ let negative=Math.floor(wrong/3);
+ let score=correct-negative;
+ let status=score>=15.5
+ ? "<span style='color:green'>PASS</span>"
+ : "<span style='color:red'>FAIL</span>";
+
+ document.getElementById("result").innerHTML=
+ `Correct: ${correct} | Wrong: ${wrong}<br>
+  Final Score: ${score}<br>Status: ${status}`;
+}
+</script>
+</body>
+</html>
